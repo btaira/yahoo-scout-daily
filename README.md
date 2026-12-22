@@ -1,18 +1,22 @@
-# Yahoo Scout Daily — GitHub Replica & Daily Backup
+# Yahoo Scout Daily — GitHub Replica & Latest Board Copy
 
 Public, read-only replica of Brent's Yahoo Scout Daily board. The live app is a
 Muse full-stack space (`yahoo-scout-daily`) with its own database, actions, and
-weekday ~7:30 a.m. PT run. This repo makes the same board visible on GitHub
-Pages from the daily backup, without pretending the static page can refresh,
-add/remove, or reorder tickers.
+weekday ~7:30 a.m. PT run. Every time the Scout is run, the latest copy of the
+board is posted here, so this repo makes the same board visible on GitHub
+Pages without pretending the static page can refresh, add/remove, or reorder
+tickers. The hero is the artifact's own illustration (`hero.webp`), embedded in
+`index.html` as a base64 data URI because the GitHub snapshot push carries
+UTF-8 files only.
 
 - `index.html` — static replica of the artifact board (hero, mood gauge,
   by-the-numbers, Worth-your-attention chips, filters/sort, Watchlist + IRA
   card grids, sparklines, origin badges, View-more metrics/headlines, glow rules)
 - `spec.html` — human-readable board spec and rebuild notes
-- `data/latest.json` — most recent full board backup; `index.html` renders from it
-- `data/backup-YYYY-MM-DD.json` — dated snapshots, committed each weekday after
-  the 7:30 a.m. PT run (backup job ~8:05 a.m. PT)
+- `data/latest.json` — latest full board copy, posted after every Scout run;
+  `index.html` renders from it
+- `data/backup-YYYY-MM-DD.json` — dated snapshot for that day (the day's latest
+  run wins); a weekday ~8:05 a.m. PT job only reconciles if a post was missed
 
 Current lists (2026-12-22, 17 names, saved order):
 - Watchlist: CSCO, LMT, T, ANT, VZ, INTC, F, 10Y=F, GLD, IBM, MSFT, AMD, LLY
