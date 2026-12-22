@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yahoo Scout Daily — Spec &amp; Daily Backup</title>
+<style>
+  :root{--ink:#24304d;--paper:#fff8ec;--pink:#ffd9e8;--mint:#d3f2e3;--sky:#d6e9ff;--butter:#ffefc2;--lav:#e7dcff;--coral:#ffb59e}
+  *{box-sizing:border-box} body{margin:0;font-family:"Comic Sans MS","Segoe UI",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+  header{padding:28px 20px 8px;text-align:center} h1{margin:0;font-size:2.2rem} .sub{opacity:.75}
+  main{max-width:980px;margin:0 auto;padding:16px;display:grid;gap:16px}
+  section{border:2.5px solid var(--ink);border-radius:18px;padding:16px 20px;box-shadow:4px 4px 0 var(--ink)}
+  .pink{background:var(--pink)} .mint{background:var(--mint)} .sky{background:var(--sky)} .butter{background:var(--butter)} .lav{background:var(--lav)} .coral{background:var(--coral)}
+  h2{margin:0 0 8px;font-size:1.25rem} ul{margin:6px 0;padding-left:20px} li{margin:4px 0}
+  .tickers{display:flex;flex-wrap:wrap;gap:8px} .t{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:700}
+  .t a{color:inherit;text-decoration:none} code{background:#fff;border:1.5px solid var(--ink);border-radius:6px;padding:0 6px}
+  footer{text-align:center;padding:18px;opacity:.7;font-size:.9rem}
+  .glow-r{box-shadow:0 0 18px 4px rgba(230,60,60,.55)} .glow-g{box-shadow:0 0 18px 4px rgba(40,180,90,.55)}
+</style>
+</head>
+<body>
+<header>
+  <h1>📈 Yahoo Scout Daily</h1>
+  <p class="sub">Spec &amp; daily backup for Brent's Muse space · live app runs in Muse, this page is the portable record</p>
+</header>
+<main>
+  <section class="sky">
+    <h2>🎯 What it is</h2>
+    <ul>
+      <li>Daily board of Brent's Yahoo Finance Watchlist + IRA names, refreshed weekdays <b>~7:30 a.m. PT</b> (an hour after market open, to see early mood).</li>
+      <li>Briefs: genuine Yahoo Scout “What's happening” panels first (signed-out), rebuilt Scout-format briefs as fallback when Yahoo rate-limits (~19 tickers).</li>
+      <li>Highlights message lands in the Muse side chat “Yahoo Scout Daily” after each run: names checked, up/down mood, originals vs rebuilt, important-news flags, biggest movers. No buy/sell advice.</li>
+      <li>Pastel sketchnote style (Brent Infographic Style).</li>
+    </ul>
+  </section>
+
+  <section class="mint">
+    <h2>🧺 Current lists (17 names, as of 2026-12-22)</h2>
+    <p><b>Watchlist (13)</b></p>
+    <div class="tickers">
+      <span class="t"><a href="https://finance.yahoo.com/quote/ANT?p=ANT">ANT</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/10Y=F?p=10Y=F">10Y=F</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/IBM?p=IBM">IBM</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/CSCO?p=CSCO">CSCO</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/LMT?p=LMT">LMT</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/T?p=T">T</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/VZ?p=VZ">VZ</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/F?p=F">F</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/GLD?p=GLD">GLD</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/MSFT?p=MSFT">MSFT</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/AMD?p=AMD">AMD</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/LLY?p=LLY">LLY</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/INTC?p=INTC">INTC</a></span>
+    </div>
+    <p><b>IRA (4)</b></p>
+    <div class="tickers">
+      <span class="t"><a href="https://finance.yahoo.com/quote/TSM?p=TSM">TSM</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/GOOG?p=GOOG">GOOG</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/TM?p=TM">TM</a></span>
+      <span class="t"><a href="https://finance.yahoo.com/quote/SMCI?p=SMCI">SMCI</a></span>
+    </div>
+    <ul>
+      <li>Removed Dec 22, 2026 (do not reseed): CLS, AVGO, BRK.B, RTX, JPM, SWVXX, ^VIX, VUSXX, VYCAX.</li>
+      <li>SMCI + INTC stand-downs (Nov 6, 2026) both lifted by Brent Dec 22, 2026.</li>
+      <li>Cards reorder ↑/↓ <b>within their own list only</b>; order saved server-side, survives refresh. No IRA↔Watchlist swap (removed — Brent will never swap).</li>
+      <li>Add/remove ticker supported; removal purges ticker + snapshot + refresh-status (no orphan counts).</li>
+    </ul>
+  </section>
+
+  <section class="butter">
+    <h2>🃏 Card spec</h2>
+    <ul>
+      <li>Price, day % move, sparkline, Scout brief summary, View-more bullets, linked headlines, IMPORTANT flag with reason.</li>
+      <li>No suggested questions (removed Dec 22). Metrics only.</li>
+      <li><b>6-metric box (3×2):</b> Market cap · Beta · Latest Q revenue (period-end + YoY, reporting currency) · Forecasted P/E (forward) · Analyst target upside % (consensus target vs price) · Next earnings (date + days away).</li>
+      <li>Fundamentals from Yahoo <code>quoteSummary</code> on every refresh; “—” where not applicable (10Y, GLD), never fabricated.</li>
+      <li>10Y card shows yield % + bp change.</li>
+    </ul>
+  </section>
+
+  <section class="pink">
+    <h2>✨ Attention &amp; glow rules</h2>
+    <ul>
+      <li><b>Worth your attention:</b> up moves green-tinted with green %; down moves red-tinted.</li>
+      <li><b>Glow:</b> |day move| ≥ 3% → green/red glow around card + attention chip; ≥ 5% → stronger glow. 10Y glows on ≥ 10bp yield move.</li>
+    </ul>
+    <p><span class="t glow-r">AMD −7.48% 🔴 glow</span> <span class="t glow-g">TM +1.82% 🟢 no glow (&lt;3%)</span></p>
+  </section>
+
+  <section class="lav">
+    <h2>🗄️ Daily backup</h2>
+    <ul>
+      <li><code>data/latest.json</code> — most recent board state (lists, order, per-ticker price/move/metrics/flags).</li>
+      <li><code>data/backup-YYYY-MM-DD.json</code> — dated snapshot, committed each weekday after the 7:30 a.m. PT run.</li>
+      <li>This page (<code>index.html</code>) is the human-readable spec; update it whenever the board's rules or lists change.</li>
+    </ul>
+  </section>
+
+  <section class="coral">
+    <h2>⚙️ Rebuild notes</h2>
+    <ul>
+      <li>Live app: Muse full-stack space <code>yahoo-scout-daily</code> (hosted DB + actions + cron). This repo is spec + backup, not the running code.</li>
+      <li>Data sources: Yahoo Finance quote pages (Scout panels, signed-out), Yahoo <code>quoteSummary</code> API (fundamentals: incomeStatementHistoryQuarterly, defaultKeyStatistics, financialData, calendarEvents).</li>
+      <li>Portable rebuild would need a server or scheduled fetcher — browser-only Yahoo fetching hits CORS/rate limits.</li>
+    </ul>
+  </section>
+</main>
+<footer>Yahoo Scout Daily · spec v2026-12-22 · backup in <code>data/</code></footer>
+</body>
+</html>
