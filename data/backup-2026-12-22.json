@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "asOf": "2026-12-22",
-  "generatedAt": "2026-12-22T18:47:02Z",
+  "generatedAt": "2026-12-22T23:00:53Z",
   "source": "Muse space yahoo-scout-daily (getDashboard)",
   "status": {
     "asOf": "2026-12-22T17:49:21.092Z",
@@ -82,6 +82,13 @@
     "running": false,
     "runningUntil": null
   },
+  "verification": {
+    "checkedAt": "2026-12-22T23:00:50.640Z",
+    "failures": [],
+    "passed": 17,
+    "repaired": [],
+    "total": 17
+  },
   "lists": {
     "watchlist": [
       "CSCO",
@@ -109,6 +116,8 @@
     {
       "id": 5,
       "list": "watchlist",
+      "symbol": "CSCO",
+      "sortOrder": 0,
       "snapshot": {
         "beta": 0.8996752,
         "bullets": [
@@ -242,13 +251,13 @@
         "week52Low": 72.8,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "CSCO",
-      "sortOrder": 0
+      }
     },
     {
       "id": 7,
       "list": "watchlist",
+      "symbol": "LMT",
+      "sortOrder": 1,
       "snapshot": {
         "beta": 0.14516105,
         "bullets": [
@@ -388,13 +397,13 @@
         "week52Low": 464.88,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "LMT",
-      "sortOrder": 1
+      }
     },
     {
       "id": 8,
       "list": "watchlist",
+      "symbol": "T",
+      "sortOrder": 2,
       "snapshot": {
         "beta": null,
         "bullets": [
@@ -402,11 +411,11 @@
           "AT&T is down 3.8% in 2026, while Verizon is up 23.7% and T-Mobile is down 17.3%.",
           "Analysts' earnings estimates for 2026 and 2027 have edged up over the last 90 days, after AT&T raised its 2026 outlook in October and again in December."
         ],
-        "change": null,
-        "changePercent": null,
-        "currency": null,
-        "dayHigh": null,
-        "dayLow": null,
+        "change": 0.365,
+        "changePercent": 1.549,
+        "currency": "USD",
+        "dayHigh": 23.955,
+        "dayLow": 23.685,
         "fetchedAt": "2026-12-22T15:32:49.603Z",
         "forwardPe": 9.1529,
         "headlines": [
@@ -455,28 +464,94 @@
         "name": "AT&T Inc.",
         "nextEarningsDate": "2027-01-27",
         "origin": "yahoo-scout",
-        "price": null,
-        "quoteAsOf": null,
+        "price": 23.935,
+        "quoteAsOf": "2026-12-22T20:40:00.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.053,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
         "sourcesCount": null,
-        "spark": [],
+        "spark": [
+          25.100000381469727,
+          25.299999237060547,
+          25.450000762939453,
+          25.3799991607666,
+          24.899999618530273,
+          24.479999542236328,
+          24.399999618530273,
+          24.299999237060547,
+          24.299999237060547,
+          24.239999771118164,
+          24.43000030517578,
+          24.469999313354492,
+          24.8700008392334,
+          22.18000030517578,
+          22.489999771118164,
+          22.850000381469727,
+          23.049999237060547,
+          23.5,
+          23.440000534057617,
+          23.200000762939453,
+          23.420000076293945,
+          21.90999984741211,
+          22.739999771118164,
+          20.93000030517578,
+          20.850000381469727,
+          20.940000534057617,
+          20.700000762939453,
+          20.920000076293945,
+          21.40999984741211,
+          21.440000534057617,
+          21.38999938964844,
+          21.829999923706055,
+          21.81999969482422,
+          21.6299991607666,
+          21.799999237060547,
+          21.940000534057617,
+          22.260000228881836,
+          22.18000030517578,
+          22.18000030517578,
+          22.36000061035156,
+          22.290000915527344,
+          21.950000762939453,
+          21.850000381469727,
+          22.309999465942383,
+          22.299999237060547,
+          22.8799991607666,
+          22.969999313354492,
+          23.209999084472656,
+          23.100000381469727,
+          22.770000457763672,
+          23.049999237060547,
+          22.88999938964844,
+          22.899999618530273,
+          22.979999542236328,
+          22.88999938964844,
+          22.329999923706055,
+          22.469999313354492,
+          22.530000686645508,
+          22.549999237060547,
+          22.299999237060547,
+          22.43000030517578,
+          22.760000228881836,
+          23.6200008392334,
+          23.56999969482422,
+          23.934999465942383
+        ],
         "summary": "AT&T is expanding its satellite strategy through a planned AST SpaceMobile partnership, targeting coverage in areas without traditional towers. Goldman Sachs raised its price target to $30 while maintaining a Buy rating, as AT&T faces slower fiber growth, cybersecurity costs, and upcoming earnings scrutiny.",
         "targetMeanPrice": 27.5,
         "viewMore": null,
-        "week52High": null,
-        "week52Low": null,
+        "week52High": 29.44,
+        "week52Low": 19.89,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "T",
-      "sortOrder": 2
+      }
     },
     {
       "id": 2,
       "list": "watchlist",
+      "symbol": "ANT",
+      "sortOrder": 3,
       "snapshot": {
         "beta": -0.014091891,
         "bullets": [
@@ -566,13 +641,13 @@
         "week52Low": 73.85,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "ANT",
-      "sortOrder": 3
+      }
     },
     {
       "id": 9,
       "list": "watchlist",
+      "symbol": "VZ",
+      "sortOrder": 4,
       "snapshot": {
         "beta": 0.2518963,
         "bullets": [
@@ -706,13 +781,13 @@
         "week52Low": 38.68,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "VZ",
-      "sortOrder": 4
+      }
     },
     {
       "id": 32,
       "list": "watchlist",
+      "symbol": "INTC",
+      "sortOrder": 5,
       "snapshot": {
         "beta": 2.486625,
         "bullets": [
@@ -846,13 +921,13 @@
         "week52Low": 34.95,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "INTC",
-      "sortOrder": 5
+      }
     },
     {
       "id": 10,
       "list": "watchlist",
+      "symbol": "F",
+      "sortOrder": 6,
       "snapshot": {
         "beta": null,
         "bullets": [
@@ -860,11 +935,11 @@
           "Ford recalled over 340,000 U.S. Mustangs because the instrument-panel passenger airbag door might not separate along its intended tear seam.",
           "On December 15, Ford extended a $3 billion credit line through 2027 with JPMorgan Chase and other lenders."
         ],
-        "change": null,
-        "changePercent": null,
-        "currency": null,
-        "dayHigh": null,
-        "dayLow": null,
+        "change": 0.054,
+        "changePercent": 0.43,
+        "currency": "USD",
+        "dayHigh": 12.59,
+        "dayLow": 12.39,
         "fetchedAt": "2026-12-22T15:34:09.801Z",
         "forwardPe": 6.7763186,
         "headlines": [
@@ -913,28 +988,94 @@
         "name": "Ford Motor Company",
         "nextEarningsDate": "2027-02-10",
         "origin": "yahoo-scout",
-        "price": null,
-        "quoteAsOf": null,
+        "price": 12.554,
+        "quoteAsOf": "2026-12-22T20:40:02.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": -0.02,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
         "sourcesCount": null,
-        "spark": [],
+        "spark": [
+          13.100000381469728,
+          12.9399995803833,
+          12.600000381469728,
+          12.710000038146973,
+          12.380000114440918,
+          12.300000190734863,
+          12.0600004196167,
+          12.270000457763672,
+          12.100000381469728,
+          12.149999618530272,
+          12.279999732971191,
+          12.119999885559082,
+          12.25,
+          12.170000076293944,
+          12,
+          12.100000381469728,
+          12.050000190734863,
+          12.3100004196167,
+          12.43000030517578,
+          12.18000030517578,
+          12.149999618530272,
+          11.899999618530272,
+          11.9399995803833,
+          11.600000381469728,
+          11.579999923706056,
+          11.710000038146973,
+          11.949999809265137,
+          12.359999656677246,
+          12.25,
+          12.600000381469728,
+          12.3100004196167,
+          12.670000076293944,
+          12.529999732971191,
+          12.4399995803833,
+          12.520000457763672,
+          12.279999732971191,
+          12.25,
+          11.899999618530272,
+          11.90999984741211,
+          11.56999969482422,
+          11.34000015258789,
+          11.279999732971191,
+          11.239999771118164,
+          11.170000076293944,
+          11.649999618530272,
+          11.949999809265137,
+          12.170000076293944,
+          12.329999923706056,
+          12.3100004196167,
+          12.31999969482422,
+          11.470000267028809,
+          11.31999969482422,
+          11.979999542236328,
+          12.109999656677246,
+          11.789999961853027,
+          11.520000457763672,
+          11.40999984741211,
+          11.670000076293944,
+          11.579999923706056,
+          11.369999885559082,
+          11.43000030517578,
+          11.609999656677246,
+          11.859999656677246,
+          12.5,
+          12.55370044708252
+        ],
         "summary": "Ford faces a proposed U.S. ban on Chinese-made vehicles, major safety recalls, and tariff uncertainty. Morgan Stanley's $15 target depends on stronger earnings, Ford Energy growth, and improved profitability. The upcoming fourth-quarter results and 2027 guidance will test that outlook.",
         "targetMeanPrice": 15.01632,
         "viewMore": null,
-        "week52High": null,
-        "week52Low": null,
+        "week52High": 17.78,
+        "week52Low": 11.05,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "F",
-      "sortOrder": 6
+      }
     },
     {
       "id": 3,
       "list": "watchlist",
+      "symbol": "10Y=F",
+      "sortOrder": 7,
       "snapshot": {
         "beta": null,
         "bullets": [
@@ -1002,7 +1143,73 @@
         "revenuePeriodEnd": null,
         "sourceLabel": "Rebuilt in Yahoo Scout format · yield from public news",
         "sourcesCount": 5,
-        "spark": [],
+        "spark": [
+          4.9679999351501465,
+          5.113999843597412,
+          5.1620001792907715,
+          5.184000015258789,
+          5.239999771118164,
+          5.255000114440918,
+          5.293000221252441,
+          5.236999988555908,
+          5.2769999504089355,
+          5.310999870300293,
+          5.269000053405762,
+          5.2769999504089355,
+          5.230999946594238,
+          5.24399995803833,
+          5.239999771118164,
+          5.2170000076293945,
+          5.190000057220459,
+          5.089000225067139,
+          5.0980000495910645,
+          5.136000156402588,
+          5.117000102996826,
+          5.145999908447266,
+          4.953000068664551,
+          4.98799991607666,
+          4.986000061035156,
+          4.993000030517578,
+          5.045000076293945,
+          4.988999843597412,
+          4.928999900817871,
+          4.894000053405762,
+          4.952000141143799,
+          4.894000053405762,
+          4.836999893188477,
+          4.859000205993652,
+          4.863999843597412,
+          4.982999801635742,
+          4.998000144958496,
+          5.103000164031982,
+          5.1539998054504395,
+          5.120999813079834,
+          5.103000164031982,
+          5.065999984741211,
+          5.052000045776367,
+          4.9120001792907715,
+          4.918000221252441,
+          4.9039998054504395,
+          4.8480000495910645,
+          4.935999870300293,
+          4.922999858856201,
+          5.053999900817871,
+          5.076000213623047,
+          5.076000213623047,
+          5.021999835968018,
+          5.004000186920166,
+          5.004000186920166,
+          4.936999797821045,
+          4.928999900817871,
+          4.882999897003174,
+          4.859000205993652,
+          4.839000225067139,
+          4.894999980926514,
+          4.9710001945495605,
+          4.979000091552734,
+          5.010000228881836,
+          5.011000156402588
+        ],
         "summary": "Treasury yields held steady Tuesday as rising oil raised inflation concerns while falling stocks, with Nasdaq down more than 1% early, boosted bond demand, keeping the 10-year above 5% after Monday's first move there since December 9. BMO sees a possible retest of September's peak, but little-changed overseas yields suggest investors await a clearer catalyst.",
         "targetMeanPrice": null,
         "viewMore": "The 10-year Treasury yield is 5.02%, up 1.1 basis points as of Dec 22, 12:49 PM ET. On Monday, the 10-year yield rose 0.030 percentage point as its price fell 8/32 to 99 30/32, climbing above 5% for the first time since December 9. In Europe, the 10-year German Bund yield rose 1.8 basis points to 3.224%, while the 10-year gilt yield climbed 0.8 basis point to 5.039% after U.K. third-quarter GDP growth was revised down to 0.6% from 0.7%. The Nasdaq Composite fell more than 1% in early Tuesday trading, partly as U.S. legislation restricting China's access to advanced chips renewed concerns about artificial-intelligence companies. Based on 5 sources.",
@@ -1010,13 +1217,13 @@
         "week52Low": null,
         "yieldChangeBps": 1.1,
         "yieldPercent": 5.02
-      },
-      "symbol": "10Y=F",
-      "sortOrder": 7
+      }
     },
     {
       "id": 12,
       "list": "watchlist",
+      "symbol": "GLD",
+      "sortOrder": 8,
       "snapshot": {
         "beta": 0.20970263,
         "bullets": [
@@ -1156,13 +1363,13 @@
         "week52Low": 313.96,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "GLD",
-      "sortOrder": 8
+      }
     },
     {
       "id": 4,
       "list": "watchlist",
+      "symbol": "IBM",
+      "sortOrder": 9,
       "snapshot": {
         "beta": 0.74367535,
         "bullets": [
@@ -1296,13 +1503,13 @@
         "week52Low": 199.19,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "IBM",
-      "sortOrder": 9
+      }
     },
     {
       "id": 13,
       "list": "watchlist",
+      "symbol": "MSFT",
+      "sortOrder": 10,
       "snapshot": {
         "beta": 1.0739572,
         "bullets": [
@@ -1436,13 +1643,13 @@
         "week52Low": 349.2,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "MSFT",
-      "sortOrder": 10
+      }
     },
     {
       "id": 14,
       "list": "watchlist",
+      "symbol": "AMD",
+      "sortOrder": 11,
       "snapshot": {
         "beta": 2.5877516,
         "bullets": [
@@ -1582,13 +1789,13 @@
         "week52Low": 188.22,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "AMD",
-      "sortOrder": 11
+      }
     },
     {
       "id": 16,
       "list": "watchlist",
+      "symbol": "LLY",
+      "sortOrder": 12,
       "snapshot": {
         "beta": 0.3283432,
         "bullets": [
@@ -1722,13 +1929,13 @@
         "week52Low": 850.51,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "LLY",
-      "sortOrder": 12
+      }
     },
     {
       "id": 22,
       "list": "ira",
+      "symbol": "GOOG",
+      "sortOrder": 0,
       "snapshot": {
         "beta": 1.2179295,
         "bullets": [
@@ -1856,13 +2063,13 @@
         "week52Low": 259,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "GOOG",
-      "sortOrder": 0
+      }
     },
     {
       "id": 21,
       "list": "ira",
+      "symbol": "TSM",
+      "sortOrder": 1,
       "snapshot": {
         "beta": 0.92389643,
         "bullets": [
@@ -2002,13 +2209,13 @@
         "week52Low": null,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "TSM",
-      "sortOrder": 1
+      }
     },
     {
       "id": 23,
       "list": "ira",
+      "symbol": "TM",
+      "sortOrder": 2,
       "snapshot": {
         "beta": 0.4040935,
         "bullets": [
@@ -2148,13 +2355,13 @@
         "week52Low": null,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "TM",
-      "sortOrder": 2
+      }
     },
     {
       "id": 31,
       "list": "ira",
+      "symbol": "SMCI",
+      "sortOrder": 3,
       "snapshot": {
         "beta": 2.3368983,
         "bullets": [
@@ -2294,9 +2501,7 @@
         "week52Low": 19.48,
         "yieldChangeBps": null,
         "yieldPercent": null
-      },
-      "symbol": "SMCI",
-      "sortOrder": 3
+      }
     }
   ],
   "removedDoNotReseed": [
