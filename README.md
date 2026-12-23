@@ -18,8 +18,8 @@ UTF-8 files only.
 - `data/backup-YYYY-MM-DD.json` — dated snapshot for that day (the day's latest
   run wins); a weekday ~8:05 a.m. PT job only reconciles if a post was missed
 
-Current lists (2026-12-22, 17 names, saved order):
-- Watchlist: CSCO, LMT, T, ANT, VZ, INTC, F, 10Y=F, GLD, IBM, MSFT, AMD, LLY
+Current lists (2026-12-23, 18 names, saved order):
+- Watchlist: CSCO, LMT, T, ANT, VZ, INTC, F, 10Y=F, GLD, IBM, MSFT, AMD, LLY, SPCX
 - IRA: GOOG, TSM, TM, SMCI
 
 Removed Dec 22, 2026 (do not reseed): CLS, AVGO, BRK.B, RTX, JPM, SWVXX,
