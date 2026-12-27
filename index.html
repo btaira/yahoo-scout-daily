@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yahoo Scout Daily</title>
+<script>/* Saved theme, before first paint. The key is shared by every btaira.github.io page. */
+try { const t = localStorage.getItem('bt-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}</script>
 <meta name="description" content="Static replica of Brent's Yahoo Scout Daily board; the latest copy is posted after every Scout run.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -113,15 +115,91 @@ footer p{line-height:1.5;font-weight:650}
 .loading,.error{padding:28px;background:#fff;font-weight:900}
 @media(max-width:980px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}header{flex-direction:column}.actions{justify-content:flex-start}}
 @media(max-width:640px){.wrap{padding:18px 12px 42px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.gauge-wrap{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.card{min-height:0}.list-head h2{font-size:2.45rem}}
-@media(prefers-color-scheme:dark){
-  :root{--paper:#12172b;--ink:#f4f1df;--card:#1c2442;--muted:#b9c2dc;--sky:#274b68;--mint:#24543a;--gold:#66511f;--coral:#6b343d;--lav:#44386e}
-  body{background:var(--paper)} .panel,.attention,.loading,.error{background:#1c2442}.stat,.metric,.badge,.pill,.filter,select,input[type=text]{background:#12172b;color:var(--ink)}
-  .card:nth-child(n){background:#1c2442}.summary,.company,.chip small{color:var(--ink)}.chip{background:#1c2442;color:var(--ink)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#12172b;--ink:#f4f1df;--card:#1c2442;--muted:#b9c2dc;--sky:#274b68;--mint:#24543a;--gold:#66511f;--coral:#6b343d;--lav:#44386e}
+  :root:not([data-theme="light"]) body{background:var(--paper)}
+  :root:not([data-theme="light"]) .panel, :root:not([data-theme="light"]) .attention, :root:not([data-theme="light"]) .loading, :root:not([data-theme="light"]) .error{background:#1c2442}
+  :root:not([data-theme="light"]) .stat, :root:not([data-theme="light"]) .metric, :root:not([data-theme="light"]) .badge, :root:not([data-theme="light"]) .pill, :root:not([data-theme="light"]) .filter, :root:not([data-theme="light"]) select, :root:not([data-theme="light"]) input[type=text]{background:#12172b;color:var(--ink)}
+  :root:not([data-theme="light"]) .static-note, :root:not([data-theme="light"]) .btn.secondary, :root:not([data-theme="light"]) .chip.up, :root:not([data-theme="light"]) .chip.down, :root:not([data-theme="light"]) .pill.up, :root:not([data-theme="light"]) .pill.down, :root:not([data-theme="light"]) .pill.flat, :root:not([data-theme="light"]) .controls-mini button{background:#12172b}
+  :root:not([data-theme="light"]) .btn:not(.secondary), :root:not([data-theme="light"]) .filter.active, :root:not([data-theme="light"]) .starburst{color:#101b45}
+  :root:not([data-theme="light"]) .filter.active{background:var(--marker)}
+  :root:not([data-theme="light"]) .important-reason, :root:not([data-theme="light"]) .spark{background:rgba(18,23,43,.55)}
+  :root:not([data-theme="light"]) .marker{color:#101b45;background:linear-gradient(transparent 6%,var(--marker) 6%,var(--marker) 94%,transparent 94%)}
+  :root:not([data-theme="light"]) .tape{color:#101b45}
+  :root:not([data-theme="light"]) .gauge text{fill:var(--ink)}
+  :root:not([data-theme="light"]) main a:not(.chip), :root:not([data-theme="light"]) footer a, :root:not([data-theme="light"]) summary{color:#8dc6ff}
+  :root:not([data-theme="light"]) .up{--green:#6fdc96}
+  :root:not([data-theme="light"]) .down{--red:#ff9a94}
+  :root:not([data-theme="light"]) .card:nth-child(n){background:#1c2442}
+  :root:not([data-theme="light"]) .summary, :root:not([data-theme="light"]) .company, :root:not([data-theme="light"]) .chip small{color:var(--ink)}
+  :root:not([data-theme="light"]) .chip{background:#1c2442;color:var(--ink)}
 }
+/* Same rules when Dark is chosen */
+:root[data-theme="dark"]{--paper:#12172b;--ink:#f4f1df;--card:#1c2442;--muted:#b9c2dc;--sky:#274b68;--mint:#24543a;--gold:#66511f;--coral:#6b343d;--lav:#44386e}
+:root[data-theme="dark"] body{background:var(--paper)}
+:root[data-theme="dark"] .panel, :root[data-theme="dark"] .attention, :root[data-theme="dark"] .loading, :root[data-theme="dark"] .error{background:#1c2442}
+:root[data-theme="dark"] .stat, :root[data-theme="dark"] .metric, :root[data-theme="dark"] .badge, :root[data-theme="dark"] .pill, :root[data-theme="dark"] .filter, :root[data-theme="dark"] select, :root[data-theme="dark"] input[type=text]{background:#12172b;color:var(--ink)}
+:root[data-theme="dark"] .static-note, :root[data-theme="dark"] .btn.secondary, :root[data-theme="dark"] .chip.up, :root[data-theme="dark"] .chip.down, :root[data-theme="dark"] .pill.up, :root[data-theme="dark"] .pill.down, :root[data-theme="dark"] .pill.flat, :root[data-theme="dark"] .controls-mini button{background:#12172b}
+:root[data-theme="dark"] .btn:not(.secondary), :root[data-theme="dark"] .filter.active, :root[data-theme="dark"] .starburst{color:#101b45}
+:root[data-theme="dark"] .filter.active{background:var(--marker)}
+:root[data-theme="dark"] .important-reason, :root[data-theme="dark"] .spark{background:rgba(18,23,43,.55)}
+:root[data-theme="dark"] .marker{color:#101b45;background:linear-gradient(transparent 6%,var(--marker) 6%,var(--marker) 94%,transparent 94%)}
+:root[data-theme="dark"] .tape{color:#101b45}
+:root[data-theme="dark"] .gauge text{fill:var(--ink)}
+:root[data-theme="dark"] main a:not(.chip), :root[data-theme="dark"] footer a, :root[data-theme="dark"] summary{color:#8dc6ff}
+:root[data-theme="dark"] .up{--green:#6fdc96}
+:root[data-theme="dark"] .down{--red:#ff9a94}
+:root[data-theme="dark"] .card:nth-child(n){background:#1c2442}
+:root[data-theme="dark"] .summary, :root[data-theme="dark"] .company, :root[data-theme="dark"] .chip small{color:var(--ink)}
+:root[data-theme="dark"] .chip{background:#1c2442;color:var(--ink)}
+
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light !important; }
+:root[data-theme="dark"] { color-scheme: dark !important; }
+
+/* Site controls: All sites, GitHub, theme. Same block on every btaira.github.io page. */
+.site-nav, .verbar { --bg: var(--card); --text: var(--ink); --line: var(--ink); }
+.site-nav { display: flex; align-items: center; gap: 1.25rem; color: var(--text); font-weight: 600; font-size: .92rem; }
+.site-nav a, .site-theme { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 40px; color: inherit; text-decoration: none; white-space: nowrap; }
+.site-nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.site-nav svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }
+.site-theme { position: relative; padding-left: 1.25rem; border-left: 1px solid var(--line); }
+.site-theme select { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; min-height: 40px; padding: 0 1.35rem 0 0; cursor: pointer; }
+.site-theme option { background: var(--bg); color: var(--text); }
+.site-theme svg:last-child { position: absolute; right: 0; width: 14px; pointer-events: none; }
+@media (max-width: 760px) { /* icons only */
+  .site-nav { gap: 0; }
+  .site-nav a span, .site-theme svg:last-child { display: none; }
+  .site-nav a, .site-theme { width: 40px; padding: 0; border: 0; }
+  .site-nav svg { width: 21px; height: 21px; }
+  .site-theme select { position: absolute; inset: 0; width: 100%; padding: 0; font-size: 16px; opacity: 0; }
+  .site-theme:focus-within { outline: 2px solid currentColor; border-radius: 8px; }
+}
+
+/* Version box: version, snapshot, weak spots, next refresh. */
+.verbar {
+  display: flex; flex-wrap: wrap; gap: 2px; min-height: 2.6rem; overflow: hidden;
+  border: 2px solid var(--line); border-radius: 12px; background: var(--line); font-size: .88rem;
+}
+.verbar > span { padding: .45rem .9rem; background: var(--bg); }
+.verbar .vb-ver { background: var(--vb-tag, #E1D6FA); color: #101B45; font-weight: 700; letter-spacing: .03em; }
+.verbar .vb-date { font-weight: 700; }
+.verbar .vb-stale { background: var(--vb-warn, #FFE3A0); color: #101B45; font-weight: 600; }
+.verbar .vb-fresh { flex: 1 1 200px; color: var(--muted); }
+@media (max-width: 1000px) { .verbar > span { flex: 1 1 auto; } }
+.site-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+header { margin-bottom: 14px; }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <div class="site-row"><span></span>
+    <div class="site-nav" role="group" aria-label="Site">
+      <a href="https://btaira.github.io/ai-github-pages/" title="All sites" aria-label="All sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>All sites</span></a>
+      <a href="https://github.com/btaira/yahoo-scout-daily" title="GitHub repository" aria-label="GitHub repository"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-3.6c0-.9.1-1.4.6-1.9-3.7-.5-7.2-1.6-7.2-7A5.5 5.5 0 0 1 4 5.6 5.2 5.2 0 0 1 4.1 2S5.6 1.6 8 3.4a14 14 0 0 1 8 0C18.4 1.6 19.9 2 19.9 2a5.2 5.2 0 0 1 .1 3.6 5.5 5.5 0 0 1 1.6 3.9c0 5.4-3.5 6.5-7.2 7 .5.5.6 1.1.6 2V22M9 19.5c-4.8 1.7-4.6-2.7-7-2.7"/></svg><span>GitHub</span></a>
+      <label class="site-theme" title="Color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="theme-icon" d=""/></svg><select id="theme" aria-label="Color theme"><option value="light">Light</option><option value="dark">Dark</option><option value="auto" selected>Auto</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></label>
+    </div>
+  </div>
   <header>
     <div>
       <h1><span class="marker">Yahoo Scout Daily</span></h1>
@@ -133,13 +211,14 @@ footer p{line-height:1.5;font-weight:650}
       <button class="btn" disabled title="Available in the live Muse board">Scout now</button>
     </div>
   </header>
+  <div class="verbar" id="verbar" role="group" aria-label="Version and data dates"><span class="vb-ver">v1.0</span><span class="vb-date"><span id="boardDate">Board copied after each weekday run</span></span><span class="vb-fresh">Next refresh: weekdays, about 7:30 AM Pacific</span></div>
 
   <main id="app"><div class="loading sketch">Loading data/latest.json…</div></main>
 
   <footer class="sketch">
     <h2>How this page works</h2>
     <p>This is the read-only GitHub Pages replica of Brent's Yahoo Scout Daily board. Every Scout run posts the latest copy here: this page renders <a href="data/latest.json">data/latest.json</a> (dated snapshots beside it in <code>data/</code>), with the same hero illustration as the live board. Refresh, add/remove, and reorder controls belong to the live Muse board, so they are shown disabled here rather than pretending this static page is live.</p>
-    <p><a href="spec.html">Read the board spec</a> · <a href="https://github.com/btaira/yahoo-scout-daily">GitHub repo</a></p>
+    <p><a href="spec.html">Read the board spec</a> · <a href="https://github.com/btaira/yahoo-scout-daily">GitHub repo</a> · <span id="ver">v1.0</span> · <a href="https://github.com/btaira/yahoo-scout-daily/commits/main/" target="_blank" rel="noopener">Version history</a></p>
   </footer>
 </div>
 
@@ -304,6 +383,9 @@ function render(){
   const d=state.data,stats=computeStats(d.tickers),[moodTitle,moodText]=mood(stats);
   const asOf=d.asOf?new Date(d.asOf+'T12:00:00').toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric',year:'numeric'}):'Daily backup';
   $('#dateline').textContent=`${asOf} · backup as of ${d.status?.asOf?new Date(d.status.asOf).toLocaleString():(d.generatedAt||d.asOf||'—')}`;
+  if(d.asOf)$('#boardDate').textContent='Board data '+new Date(d.asOf+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+  const unpriced=stats.total-stats.priced; document.querySelector('.vb-stale')?.remove();
+  if(unpriced)$('#boardDate').parentElement.insertAdjacentHTML('afterend',`<span class="vb-stale">${unpriced} of ${stats.total} names without a price</span>`);
   const attention=[...d.tickers].filter(t=>t.snapshot.important)
     .sort((a,b)=>Math.abs(moveValue(b.snapshot)??0)-Math.abs(moveValue(a.snapshot)??0));
   const visible=visibleTickers();
@@ -359,6 +441,31 @@ fetch('data/latest.json',{cache:'no-cache'})
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
   .then(data=>{state.data=data;render();})
   .catch(err=>{$('#app').innerHTML=`<div class="error sketch">Could not load data/latest.json (${esc(err.message)}). The backup file may not have been committed yet.</div>`;});
+</script>
+<script>
+{
+/* Theme chooser */
+const ICON = {
+  light: 'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6L20 4',
+  dark: 'M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z',
+  auto: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 2v20'
+};
+const root = document.documentElement, pick = document.getElementById('theme');
+let theme = 'auto';
+try { theme = localStorage.getItem('bt-theme') || 'auto'; } catch {}
+if (!ICON[theme]) theme = 'auto';
+const show = () => { pick.value = theme; document.getElementById('theme-icon').setAttribute('d', ICON[theme]); };
+const pin = () => { if (theme !== 'auto' && root.dataset.theme !== theme) root.dataset.theme = theme; };
+pick.addEventListener('change', () => {
+  theme = pick.value;
+  if (theme === 'auto') delete root.dataset.theme;
+  pin(); show();
+  try { localStorage.setItem('bt-theme', theme); } catch {}
+});
+/* Claude's artifact viewer also sets data-theme; a pinned choice wins over it. */
+new MutationObserver(pin).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+pin(); show();
+}
 </script>
 </body>
 </html>
