@@ -13,7 +13,7 @@ try { const t = localStorage.getItem('bt-theme'); if (t === 'light' || t === 'da
 <style>
 :root{
   --paper:#fffdf7; --ink:#101b45; --marker:#ffe34d; --sky:#bfe9fd; --mint:#c9f0cb;
-  --gold:#ffe3a0; --coral:#f9bfc0; --lav:#e1d6fa; --blue:#287fd0; --green:#159447;
+  --gold:#ffe3a0; --coral:#f9bfc0; --lav:#e1d6fa; --blue:#1a5ea6; --green:#0e7536;
   --red:#c62828; --card:#ffffff; --muted:#52607f;
 }
 *{box-sizing:border-box}
@@ -94,7 +94,7 @@ section.list{margin-top:34px}
 .badge-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
 .badge{font-size:.76rem;font-weight:900;text-transform:uppercase;letter-spacing:.04em;border:2px solid var(--ink);border-radius:999px;padding:3px 9px;background:#fff}
 .badge.original{background:var(--mint)}.badge.rebuilt{background:var(--gold)}
-.starburst{display:inline-grid;place-items:center;width:82px;height:82px;float:right;margin:-4px -4px 6px 10px;color:#7a1010;font-family:Caveat,cursive;font-size:1.15rem;font-weight:700;text-align:center;line-height:.9;background:var(--marker);clip-path:polygon(50% 0,59% 13%,74% 5%,78% 20%,94% 17%,91% 33%,100% 43%,89% 52%,98% 65%,84% 70%,86% 86%,71% 82%,63% 97%,50% 87%,37% 100%,32% 84%,16% 90%,17% 74%,2% 68%,11% 55%,0 42%,14% 35%,8% 19%,24% 22%,29% 6%,42% 15%)}
+.starburst{display:inline-grid;place-items:center;width:112px;height:96px;float:right;margin:-4px -4px 6px 10px;color:#7a1010;font-family:Caveat,cursive;font-size:1.05rem;white-space:nowrap;font-weight:700;text-align:center;line-height:.9;background:var(--marker);clip-path:polygon(50% 0,59% 13%,74% 5%,78% 20%,94% 17%,91% 33%,100% 43%,89% 52%,98% 65%,84% 70%,86% 86%,71% 82%,63% 97%,50% 87%,37% 100%,32% 84%,16% 90%,17% 74%,2% 68%,11% 55%,0 42%,14% 35%,8% 19%,24% 22%,29% 6%,42% 15%)}
 .important-reason{font-weight:900;background:rgba(255,255,255,.72);border-left:5px solid var(--red);padding:8px 10px;border-radius:10px;margin:8px 0}
 .summary{font-size:1rem;line-height:1.45;font-weight:650}
 .summary h3{font-family:Caveat,cursive;font-size:1.65rem;margin:8px 0 4px}
@@ -211,14 +211,14 @@ header { margin-bottom: 14px; }
       <button class="btn" disabled title="Available in the live Muse board">Scout now</button>
     </div>
   </header>
-  <div class="verbar" id="verbar" role="group" aria-label="Version and data dates"><span class="vb-ver">v1.0</span><span class="vb-date"><span id="boardDate">Board copied after each weekday run</span></span><span class="vb-fresh">Next refresh: weekdays, about 7:30 AM Pacific</span></div>
+  <div class="verbar" id="verbar" role="group" aria-label="Version and data dates"><span class="vb-ver">v1.1</span><span class="vb-date"><span id="boardDate">Board copied after each weekday run</span></span><span class="vb-fresh">Next refresh: weekdays, about 7:30 AM Pacific</span></div>
 
   <main id="app"><div class="loading sketch">Loading data/latest.json…</div></main>
 
   <footer class="sketch">
     <h2>How this page works</h2>
     <p>This is the read-only GitHub Pages replica of Brent's Yahoo Scout Daily board. Every Scout run posts the latest copy here: this page renders <a href="data/latest.json">data/latest.json</a> (dated snapshots beside it in <code>data/</code>), with the same hero illustration as the live board. Refresh, add/remove, and reorder controls belong to the live Muse board, so they are shown disabled here rather than pretending this static page is live.</p>
-    <p><a href="spec.html">Read the board spec</a> · <a href="https://github.com/btaira/yahoo-scout-daily">GitHub repo</a> · <span id="ver">v1.0</span> · <a href="https://github.com/btaira/yahoo-scout-daily/commits/main/" target="_blank" rel="noopener">Version history</a></p>
+    <p><a href="spec.html">Read the board spec</a> · <a href="https://github.com/btaira/yahoo-scout-daily">GitHub repo</a> · <span id="ver">v1.1</span> · <a href="https://github.com/btaira/yahoo-scout-daily/commits/main/" target="_blank" rel="noopener">Version history</a></p>
   </footer>
 </div>
 
