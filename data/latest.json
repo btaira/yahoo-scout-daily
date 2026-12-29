@@ -1,83 +1,83 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-28",
-  "generatedAt": "2026-12-28T15:48:45Z",
+  "asOf": "2026-12-29",
+  "generatedAt": "2026-12-29T15:32:30Z",
   "source": "Muse space yahoo-scout-daily (getDashboard)",
   "status": {
-    "asOf": "2026-12-28T15:27:17.873Z",
-    "attemptedAt": "2026-12-28T15:25:51.686Z",
+    "asOf": "2026-12-29T15:29:43.222Z",
+    "attemptedAt": "2026-12-29T15:25:49.933Z",
     "error": null,
     "items": {
       "ticker-10": {
-        "asOf": "2026-12-28T15:26:49.507Z",
+        "asOf": "2026-12-29T15:27:10.174Z",
         "error": null
       },
       "ticker-12": {
-        "asOf": "2026-12-28T15:26:40.121Z",
+        "asOf": "2026-12-29T15:27:52.699Z",
         "error": null
       },
       "ticker-13": {
-        "asOf": "2026-12-28T15:26:37.916Z",
+        "asOf": "2026-12-29T15:27:38.466Z",
         "error": null
       },
       "ticker-14": {
-        "asOf": "2026-12-28T15:26:42.340Z",
+        "asOf": "2026-12-29T15:27:34.469Z",
         "error": null
       },
       "ticker-16": {
-        "asOf": "2026-12-28T15:26:40.311Z",
+        "asOf": "2026-12-29T15:27:35.577Z",
         "error": null
       },
       "ticker-2": {
-        "asOf": "2026-12-28T15:26:13.947Z",
+        "asOf": "2026-12-29T15:26:23.965Z",
         "error": null
       },
       "ticker-21": {
-        "asOf": "2026-12-28T15:26:58.148Z",
+        "asOf": "2026-12-29T15:28:07.424Z",
         "error": null
       },
       "ticker-22": {
-        "asOf": "2026-12-28T15:27:08.387Z",
+        "asOf": "2026-12-29T15:27:59.132Z",
         "error": null
       },
       "ticker-23": {
-        "asOf": "2026-12-28T15:26:57.443Z",
+        "asOf": "2026-12-29T15:28:18.180Z",
         "error": null
       },
       "ticker-3": {
-        "asOf": "2026-12-28T15:27:17.839Z",
+        "asOf": "2026-12-29T15:27:12.383Z",
         "error": null
       },
       "ticker-31": {
-        "asOf": "2026-12-28T15:26:55.584Z",
+        "asOf": "2026-12-29T15:28:36.206Z",
         "error": null
       },
       "ticker-32": {
-        "asOf": "2026-12-28T15:27:16.260Z",
+        "asOf": "2026-12-29T15:29:43.205Z",
         "error": null
       },
       "ticker-33": {
-        "asOf": "2026-12-28T15:27:10.680Z",
+        "asOf": "2026-12-29T15:28:49.793Z",
         "error": null
       },
       "ticker-4": {
-        "asOf": "2026-12-28T15:26:11.150Z",
+        "asOf": "2026-12-29T15:26:45.400Z",
         "error": null
       },
       "ticker-5": {
-        "asOf": "2026-12-28T15:26:02.879Z",
+        "asOf": "2026-12-29T15:26:54.909Z",
         "error": null
       },
       "ticker-7": {
-        "asOf": "2026-12-28T15:26:10.835Z",
+        "asOf": "2026-12-29T15:26:55.107Z",
         "error": null
       },
       "ticker-8": {
-        "asOf": "2026-12-28T15:26:16.649Z",
+        "asOf": "2026-12-29T15:26:24.878Z",
         "error": null
       },
       "ticker-9": {
-        "asOf": "2026-12-28T15:26:21.089Z",
+        "asOf": "2026-12-29T15:27:02.325Z",
         "error": null
       }
     },
@@ -87,7 +87,7 @@
     "runningUntil": null
   },
   "verification": {
-    "checkedAt": "2026-12-28T15:48:07.847Z",
+    "checkedAt": "2026-12-29T15:31:25.145Z",
     "failures": [],
     "passed": 18,
     "repaired": [],
@@ -124,20 +124,32 @@
       "symbol": "CSCO",
       "sortOrder": 0,
       "snapshot": {
-        "beta": 0.9507876,
+        "beta": 0.9508875,
         "bullets": [
-          "Fiscal 2027 EPS consensus increased to $5.4757 from $5.1426 over 90 days, with 24 upward revisions in the prior 30 days and the latest EPS at $1.40 versus a $1.32 consensus.",
-          "Cisco recorded 18 AI design wins in five quarters, while expected fiscal 2027 hyperscaler AI infrastructure revenue climbed to $9 billion from $7.5 billion.",
-          "Shares gained 76.4% in 2026, the Dow's biggest increase, lifting market capitalization to $525 billion as Gartner put AI infrastructure spending at more than $1.5 trillion this year."
+          "For the quarter ended October 24, Cisco reported adjusted EPS of $1.40 on revenue of $18.517 billion, up 24.42% from a year earlier.",
+          "Wall Street consensus for the current quarter is adjusted EPS of $1.35 on $18.16 billion in revenue, within Cisco's projected $1.34–$1.36 EPS and $18–$18.2 billion revenue ranges.",
+          "By December 24, Cisco's year-to-date share gain had reached 72.96%, putting it on course for its strongest year since 2003, while its $9 billion fiscal 2027 AI infrastructure forecast was more than double fiscal 2026."
         ],
-        "change": -0.305,
-        "changePercent": -0.2289,
+        "change": 2.13,
+        "changePercent": 1.6112,
         "currency": "USD",
-        "dayHigh": 133.57,
-        "dayLow": 132.01,
-        "fetchedAt": "2026-12-28T15:31:16.668Z",
-        "forwardPe": 21.990793,
+        "dayHigh": 134.55,
+        "dayLow": 131.795,
+        "fetchedAt": "2026-12-29T15:26:54.880Z",
+        "forwardPe": 22.237926,
         "headlines": [
+          {
+            "source": "gemseconomy.com",
+            "title": "Cisco shares rallied on a $9 billion AI sales target already in place",
+            "url": "https://gemseconomy.com/2026/12/29/cisco-shares-rallied-on-a-9-billion-ai-sales-target-already-in-place/",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "pro.thestreet.com",
+            "title": "New Cisco Price Target as Bull Case Comes Into View",
+            "url": "https://pro.thestreet.com/trade-ideas/new-cisco-price-target-as-bull-case-comes-into-view",
+            "when": "1 day ago"
+          },
           {
             "source": "www.nexural.io",
             "title": "CSCO (Cisco Systems, Inc.) Stock Price, News, SEC Filings & Nexural Desk Take",
@@ -145,34 +157,16 @@
             "when": "1 day ago"
           },
           {
-            "source": "easyfinancelive.com",
-            "title": "Cisco’s Next Big Move Could Catch Wall Street Off Guard",
-            "url": "https://easyfinancelive.com/news/fb3f08a2-8421-46dd-a434-1de5c06e47ce",
+            "source": "nqpulse.com",
+            "title": "Cisco shares fall 0.77% to $132.21, trailing QQQ and sector peers",
+            "url": "https://nqpulse.com/news/cisco-csco-stock-falls-december-28-2026",
             "when": "1 day ago"
           },
           {
-            "source": "www.kucoin.com",
-            "title": "Cisco Systems Shares Rise 76.4% in 2026 Amid AI-Driven Demand",
-            "url": "https://www.kucoin.com/news/flash/cisco-systems-shares-rise-76-4-in-2026-amid-ai-driven-demand",
+            "source": "www.ebc.com",
+            "title": "Cisco Stock Eyes Best Year Since 2003: The AI Cybersecurity Opportunity",
+            "url": "https://www.ebc.com/forex/cisco-stock-ai-cybersecurity-opportunity-2026",
             "when": "1 day ago"
-          },
-          {
-            "source": "quantli.com",
-            "title": "Cisco rides AI networking boom to best Dow performance in",
-            "url": "https://quantli.com/news/cisco-rides-ai-networking-boom-to-best-dow-performance-in-2026-0r3AjeAVP0-Nl3AkubPWvg",
-            "when": "1 day ago"
-          },
-          {
-            "source": "xinvestnews.com",
-            "title": "Cisco Stock Hits Record High as $9 Billion AI Outlook Lifts CSCO",
-            "url": "https://xinvestnews.com/news/cisco-stock-hits-record-high-as-9-billion-ai-outlook-lifts-csco/",
-            "when": "3 days ago"
-          },
-          {
-            "source": "trendspider.news",
-            "title": "Cisco Systems Hovers Just Below 52-Week High of $133.97 as 2026 Draws to a Close",
-            "url": "https://trendspider.news/article/csco-price-mover-1798446121693",
-            "when": "15 hours ago"
           }
         ],
         "important": false,
@@ -182,16 +176,15 @@
         "marketStatus": null,
         "name": "Cisco Systems Inc",
         "nextEarningsDate": "2027-02-10",
-        "origin": "yahoo-scout",
-        "price": 132.925,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "origin": "rebuilt",
+        "price": 134.33,
+        "quoteAsOf": "2026-12-29T15:24:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.244,
         "revenuePeriodEnd": "2026-10-31",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 5,
         "spark": [
-          106.94,
           107.63,
           108.76,
           112.2,
@@ -252,12 +245,13 @@
           131.5,
           130.62,
           131.09,
-          133.23
+          133.23,
+          132.2
         ],
-        "summary": "Cisco’s 50-day moving average recently crossed above its 200-day average, creating a golden cross that supports the near-term technical outlook. Coverage also points to stronger AI-networking demand, raised earnings estimates, and potential hyperscaler revenue growth, while elevated valuation, hardware-margin pressure, and uneven orders remain key risks.",
+        "summary": "Cisco has rallied 46% since November 20 on a $9 billion fiscal 2027 AI infrastructure target announced November 12. Bulls cite revenue up 24.42% to $18.5 billion and raised guidance to $74.8–$75.8 billion; skeptics flag valuation rising from 16.5 to 24 times earnings guidance. Next, results must meet $18–$18.2 billion revenue guidance.",
         "targetMeanPrice": 129.04167,
-        "viewMore": null,
-        "week52High": 132.4,
+        "viewMore": "CSCO is trading at $134.33, up 1.61% as of Dec 29, 10:24 AM ET. For the quarter ended October 24, Cisco reported adjusted EPS of $1.40 on revenue of $18.517 billion, up 24.42% from a year earlier. Wall Street consensus for the current quarter is adjusted EPS of $1.35 on $18.16 billion in revenue, within Cisco's projected $1.34–$1.36 EPS and $18–$18.2 billion revenue ranges. By December 24, Cisco's year-to-date share gain had reached 72.96%, putting it on course for its strongest year since 2003, while its $9 billion fiscal 2027 AI infrastructure forecast was more than double fiscal 2026. Based on 5 sources.",
+        "week52High": 133.97,
         "week52Low": 72.8,
         "yieldChangeBps": null,
         "yieldPercent": null
@@ -271,72 +265,65 @@
       "snapshot": {
         "beta": 0.14164326,
         "bullets": [
-          "Lockheed's backlog reached $292.0 billion in September, $98.4 billion above the start of the year, driven almost entirely by missile orders including two seven-year interceptor awards.",
-          "The F-35 accounted for 27% of sales and third-quarter sales grew 11%, even as spending on the next F-35 production lot passed authorized funding during the quarter.",
-          "Zacks noted Lockheed shares had advanced 30.8% while its industry fell 14.8%, citing the record backlog and expanding production capacity."
+          "The F-35 accounts for 27% of Lockheed Martin's total sales, according to the contract coverage.",
+          "LMT is up 28.9% in 2026 and has gained 7% since its December 17 close, despite giving back an early gain of about 1% after Monday's Cuba strike news.",
+          "GuruFocus says the shares trade 7.2% above its $581.95 GF Value estimate, while the 2.31% dividend yield is supported by a 49% payout ratio."
         ],
-        "change": 3.105,
-        "changePercent": 0.497,
+        "change": 2.51,
+        "changePercent": 0.4025,
         "currency": "USD",
-        "dayHigh": 634.5438,
-        "dayLow": 626.54,
-        "fetchedAt": "2026-12-28T15:31:54.077Z",
-        "forwardPe": 18.839338,
+        "dayHigh": 630,
+        "dayLow": 620.16,
+        "fetchedAt": "2026-12-29T15:26:55.078Z",
+        "forwardPe": 18.806019,
         "headlines": [
           {
-            "source": "www.merlintrader.com",
-            "title": "LMT Stock: Lockheed Martin News, Earnings, F-35 and PAC-3",
-            "url": "https://www.merlintrader.com/lockheed-martin-lmt-stock-hub/",
+            "source": "www.tradingview.com",
+            "title": "LMT Stock In Focus: Lockheed Martin Lands $100M For F-35 Software Amid US-Cuba Tensions",
+            "url": "https://www.tradingview.com/news/stocktwits:2960cd6df094b:0-lmt-stock-in-focus-lockheed-martin-lands-100m-for-f-35-software-amid-us-cuba-tensions/",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.mitrade.eu",
+            "title": "Can Lockheed Martin Stock Hold $612.76 After the Cuba Strike Fade?",
+            "url": "https://www.mitrade.eu/insights/news/live-news/article-8-2339009-20261229",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.gurufocus.com",
+            "title": "LMT Wins $157.7M in Navy Contracts for F-35, CH-53K",
+            "url": "https://www.gurufocus.com/news/9274030/lmt-wins-1577m-in-navy-contracts-for-f35-ch53k",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.tradingview.com",
+            "title": "LMT at $624: Record orders, but watch the $635 breakout",
+            "url": "https://www.tradingview.com/chart/LMT/4ZhhgrZ2-LMT-at-624-Record-orders-but-watch-the-635-breakout/",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.marketdash.com",
+            "title": "Lockheed Martin Edges Higher as Turkey Moves to Clear the F-35 Runway",
+            "url": "https://www.marketdash.com/stock-market-news/80205/lockheed-martin-edges-higher-as-turkey-moves-to-clear-the-f-35-runway",
             "when": "1 day ago"
-          },
-          {
-            "source": "www.jrhisse.com",
-            "title": "The Zacks Analyst Blog Highlights NextEra, Union Pacific, Lockheed Martin, Smith-Midland and Solesence",
-            "url": "https://www.jrhisse.com/en/news/21be24bb-94d6-48a3-a66c-9a6905c22d45",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "app.borsa321.com",
-            "title": "Defense stocks rise and travel shares fall after U.S. strike on Cuba",
-            "url": "https://app.borsa321.com/news/2026/12/28/defense-stocks-rise-and-travel-shares-fall-after-u-s-strike-on-cuba",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.hollowpointtrading.com",
-            "title": "LMT | Point Blank | Lockheed’s $625.27 test after the Navy ferry flight",
-            "url": "https://www.hollowpointtrading.com/market-tape/briefings/lockheed-mq25-flight-20261227-1700",
-            "when": "1 day ago"
-          },
-          {
-            "source": "feedsmonitor.com",
-            "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
-            "url": "https://feedsmonitor.com/article/defense-stocks-move-on-cuba-strike-nvidia-falls-on-chip-curb-news-e4ba2bdc99",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "univest.in",
-            "title": "US Defence Stocks Today: Lockheed, Boeing, RTX as Iran Eases",
-            "url": "https://univest.in/blogs/us-defence-stocks-lockheed-martin-boeing-rtx-us-iran-tensions-ease-28-december-2026",
-            "when": "15 hours ago"
           }
         ],
-        "important": true,
-        "importantReason": "U.S. strike on Cuba using Lockheed-built F-35s",
+        "important": false,
+        "importantReason": null,
         "latestQRevenue": 20711000000,
         "marketCap": 144329390000,
         "marketStatus": null,
         "name": "Lockheed Martin Corporation",
         "nextEarningsDate": "2027-01-26",
-        "origin": "yahoo-scout",
-        "price": 627.895,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "origin": "rebuilt",
+        "price": 626.12,
+        "quoteAsOf": "2026-12-29T15:25:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.113,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 4,
         "spark": [
-          512.21,
           509.25,
           505.5,
           505.41,
@@ -397,11 +384,12 @@
           609.81,
           614.74,
           620.56,
-          624.79
+          624.79,
+          623.61
         ],
-        "summary": "Lockheed Martin’s $292 billion backlog and expanding missile, aircraft, and space programs remain the central investment story. Recent geopolitical headlines have not produced new contracts or supplemental funding, limiting their immediate impact on the company. LMT is up 0.59% today, while investors continue weighing long-term demand against capacity, execution, funding, and cash-flow risks.",
+        "summary": "Lockheed Martin is in focus after F-35 jets joined U.S. strikes on Havana and it won $157.7 million in Navy F-35 and CH-53K contracts. F-35s drive 27% of sales and Turkey relinquishing Russian S-400 systems could reopen exports, but the defense budget is frozen until at least March 19. Fourth-quarter results in late January are the next test.",
         "targetMeanPrice": 665.25,
-        "viewMore": null,
+        "viewMore": "LMT is trading at $626.12, up 0.40% as of Dec 29, 10:25 AM ET. The F-35 accounts for 27% of Lockheed Martin's total sales, according to the contract coverage. LMT is up 28.9% in 2026 and has gained 7% since its December 17 close, despite giving back an early gain of about 1% after Monday's Cuba strike news. GuruFocus says the shares trade 7.2% above its $581.95 GF Value estimate, while the 2.31% dividend yield is supported by a 49% payout ratio. Based on 4 sources.",
         "week52High": 692,
         "week52Low": 476.54,
         "yieldChangeBps": null,
@@ -416,53 +404,53 @@
       "snapshot": {
         "beta": null,
         "bullets": [
-          "Goldman Sachs raised its AT&T price target on Dec. 18 to $30 from $27 while keeping a Buy rating, after AT&T raised its 2026 outlook in October and again in December.",
-          "AT&T is accelerating copper-network retirement, targeting roughly $6 billion in cost removal as customers move to internet protocol and wireless voice services.",
-          "AT&T's next report is scheduled for January 27 for Q4 2026, with an EPS estimate of $0.54."
+          "AT&T, Verizon and T-Mobile will partner with AST SpaceMobile to combine spectrum with low-Earth-orbit satellites, and AST SpaceMobile shares rose nearly 17% on December 21.",
+          "In the third quarter, AT&T revenue rose 5.3% to $32.3 billion, adjusted earnings per share rose 20% to $0.65, and the company added a record 769,000 internet customers.",
+          "AT&T's operating margin over the past year was 21.4%, its highest at any quarter-end in ten years, even as copper-based service revenue fell about 25% year over year in the quarter ended in September."
         ],
-        "change": 0.259,
-        "changePercent": 0.634,
+        "change": -0.06,
+        "changePercent": -0.245,
         "currency": "USD",
-        "dayHigh": 24.686,
-        "dayLow": 24.46,
-        "fetchedAt": "2026-12-28T15:32:30.068Z",
-        "forwardPe": 9.479705,
+        "dayHigh": 24.51,
+        "dayLow": 24.345,
+        "fetchedAt": "2026-12-29T15:26:24.842Z",
+        "forwardPe": 9.412254,
         "headlines": [
           {
-            "source": "simplywall.st",
-            "title": "Is AT&T (T) A Bargain On Copper Shutdown And Cybersecurity Spending?",
-            "url": "https://simplywall.st/stocks/us/telecom/nyse-t/att/news/is-att-t-a-bargain-on-copper-shutdown-and-cybersecurity-spen",
+            "source": "marketcrew.ai",
+            "title": "AT&T (T) stock analysis, December 28, 2026: price holds above 200‑day SMA | MarketCrew",
+            "url": "https://marketcrew.ai/reports/T/2026-12-28/att-inc-analysis-c502ea7d",
             "when": "1 day ago"
-          },
-          {
-            "source": "www.tradingview.com",
-            "title": "T Stock Price and Chart — NYSE:T — TradingView",
-            "url": "https://www.tradingview.com/symbols/NYSE-T/?solution=43000713861",
-            "when": "5 days ago"
-          },
-          {
-            "source": "www.marketbeat.com",
-            "title": "Compare Stocks: IMAX, DIS, T,  and AMC | MarketBeat",
-            "url": "https://www.marketbeat.com/compare-stocks/?Symbols=NYSE:IMAX,NYSE:DIS,NYSE:T,NYSE:AMC",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.tradingview.com",
-            "title": "T Stock Price and Chart — NYSE:T — TradingView",
-            "url": "https://www.tradingview.com/symbols/NYSE-T",
-            "when": "6 days ago"
           },
           {
             "source": "www.nexural.io",
             "title": "T (AT&T Inc.) Stock Price, News, SEC Filings & Nexural Desk Take",
             "url": "https://www.nexural.io/ticker/T",
-            "when": "4 days ago"
+            "when": "1 day ago"
           },
           {
-            "source": "www.tikr.com",
-            "title": "Goldman Sachs Raises Its AT&T Target to $30. Is It Still Too Low?",
-            "url": "https://www.tikr.com/blog/goldman-sachs-raises-its-att-target-to-30-is-it-still-too-low",
-            "when": "6 days ago"
+            "source": "www.ainvest.com",
+            "title": "AT&T's Earnings Are Outrunning Its Cash",
+            "url": "https://www.ainvest.com/news/at-and-ts-earnings-are-outrunning-its-cash-2612/",
+            "when": "1 day ago"
+          },
+          {
+            "source": "www.fool.com",
+            "title": "The 3 Best Telecom Stocks to Buy for 2027, Whether You Want Income or Growth",
+            "url": "https://www.fool.com/investing/2026/12/29/the-3-best-telecom-stocks-to-buy-for-2027-whether-you-want-income-or-growth/",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.trefis.com",
+            "title": "Is AT&T Stock Stronger Than It Looks?",
+            "url": "https://www.trefis.com/stock/t/articles/639168/is-at-t-stock-stronger-than-it-looks/2026-12-28",
+            "when": "1 day ago"
+          },
+          {
+            "source": "www.marketbeat.com",
+            "title": "Compare Stocks: VZ, T,  and FYBR | MarketBeat",
+            "url": "https://www.marketbeat.com/compare-stocks/?Symbols=NYSE:VZ,NYSE:T,NASDAQ:FYBR",
+            "when": "1 day ago"
           }
         ],
         "important": false,
@@ -472,16 +460,15 @@
         "marketStatus": null,
         "name": "AT&T Inc.",
         "nextEarningsDate": "2027-01-27",
-        "origin": "yahoo-scout",
-        "price": 24.595,
-        "quoteAsOf": "2026-12-28T15:25:46.000Z",
+        "origin": "rebuilt",
+        "price": 24.42,
+        "quoteAsOf": "2026-12-29T15:25:45.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.053,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · Yahoo quote + public news",
+        "sourcesCount": 6,
         "spark": [
-          24.899999618530273,
           24.479999542236328,
           24.399999618530273,
           24.299999237060547,
@@ -544,11 +531,12 @@
           23.950000762939453,
           24.18000030517578,
           24.440000534057617,
-          24.594999313354492
+          24.479999542236328,
+          24.420000076293945
         ],
-        "summary": "AT&T is retiring most copper and DSL service by the end of 2029 while shifting customers toward fiber, wireless, and satellite alternatives. Coverage also focuses on AT&T’s roughly 4.5% dividend yield, fiber-bundling opportunity, debt load, and planned satellite partnership with AST SpaceMobile. A separate VoIP-Pal announcement describes a competing Wi-Fi calling service, not an AT&T product.",
+        "summary": "AT&T is quiet today, with recent commentary revisiting its satellite-connectivity push and third-quarter momentum rather than fresh company news. Bulls point to 4.5% yield, 9.4 times next year's expected adjusted earnings, and at least $24 billion of buybacks planned through 2028, while skeptics note $178 billion of debt and free cash flow down 2% over nine months.",
         "targetMeanPrice": 27.5,
-        "viewMore": null,
+        "viewMore": "T is trading at $24.42, down 0.24% as of Dec 29, 10:25 AM ET. AT&T, Verizon and T-Mobile will partner with AST SpaceMobile to combine spectrum with low-Earth-orbit satellites, and AST SpaceMobile shares rose nearly 17% on December 21. In the third quarter, AT&T revenue rose 5.3% to $32.3 billion, adjusted earnings per share rose 20% to $0.65, and the company added a record 769,000 internet customers. AT&T's operating margin over the past year was 21.4%, its highest at any quarter-end in ten years, even as copper-based service revenue fell about 25% year over year in the quarter ended in September. Based on 6 sources.",
         "week52High": 29.44,
         "week52Low": 19.89,
         "yieldChangeBps": null,
@@ -563,70 +551,70 @@
       "snapshot": {
         "beta": 0.6347128,
         "bullets": [
-          "Short interest rose to 196.31 million shares from 109.93 million a month earlier, an increase of 78.6%.",
-          "Anthropic reported Q3 revenue of $16.96 billion versus $1.38 billion a year earlier, alongside $9.86 billion in compute spending, a $567 million operating loss and a $23.3 billion net loss.",
-          "It also agreed to an Nscale deal worth about $44.6 billion, with payments tied to delivered and accepted computing capacity, and five weeks after its IPO still lacks an investment-grade credit rating."
+          "Anthropic said its device-data test reached fewer than 10% of Claude accounts, and collection in its Android and iPhone apps has also stopped.",
+          "Barclays estimates Q4 sales near $19.3 billion, up from $16.96 billion in Q3, even as quarter-over-quarter revenue growth slows from about 47% to about 14%.",
+          "Analyst support remains broad, with 31 of 34 analysts (91.2%) underpinning a Strong Buy consensus, despite concerns cited around valuation and January–February share unlocks."
         ],
-        "change": -1.61,
-        "changePercent": -1.0252,
+        "change": 2.785,
+        "changePercent": 1.8066,
         "currency": "USD",
-        "dayHigh": 157.79,
-        "dayLow": 152.41,
-        "fetchedAt": "2026-12-28T15:33:09.697Z",
-        "forwardPe": -372.9464,
+        "dayHigh": 158.1,
+        "dayLow": 154.31,
+        "fetchedAt": "2026-12-29T15:26:23.916Z",
+        "forwardPe": -377.1023,
         "headlines": [
           {
-            "source": "news.dropstab.com",
-            "title": "Anthropic Stock $157: Record Close, Short Interest Up 79%",
-            "url": "https://news.dropstab.com/aggregator/7demgukp-anthropic-stock-usd157-record-close-short-interest-up-79",
+            "source": "tickerfury.com",
+            "title": "Today's ANT Stock Summary: Privacy fallout keeps coming as shares sit well above IPO",
+            "url": "https://tickerfury.com/article/ant-stock-summary-2026-12-29",
             "when": "15 hours ago"
           },
           {
-            "source": "news.investingchannel.com",
-            "title": "Anthropic Stock Breaks Below $83 Offering Price Despite Bullish Analyst Calls",
-            "url": "https://news.investingchannel.com/article/1053939/anthropic-stock-breaks-below-83-offering-price-despite-bullish-analyst-calls-378",
-            "when": "15 hours ago"
+            "source": "moneyheap.ai",
+            "title": "Anthropic, PBC (ANT) Stock: Why It's Down and Latest News | moneyheap",
+            "url": "https://moneyheap.ai/stocks/ANT",
+            "when": "1 day ago"
+          },
+          {
+            "source": "www.wsj.com",
+            "title": "Stocks to Watch: IonQ, American Airlines, Anthropic",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/stocks-to-watch-ionq-american-airlines-anthropic-HA1kuM8KIHaezc1YjsxB",
+            "when": "4 hours ago"
+          },
+          {
+            "source": "usmarketstoday.com",
+            "title": "ANT $154.16 (-1.84%) · Anthropic PBC — US Markets Today",
+            "url": "https://usmarketstoday.com/stocks/ant",
+            "when": "2 days ago"
           },
           {
             "source": "tickerfury.com",
-            "title": "Today's ANT Stock Summary: No Credit Rating, a Desktop Privacy Flap and a Sacks Jab",
-            "url": "https://tickerfury.com/article/ant-stock-summary-2026-12-28",
+            "title": "ANT at the Open: Anthropic pulls hidden Claude device-data module",
+            "url": "https://tickerfury.com/article/ant-stock-summary-2026-12-29-open",
             "when": "15 hours ago"
           },
           {
-            "source": "perplo.app",
-            "title": "Why Anthropic (ANT) fell 2.51% on December 28, 2026 | Perplo",
-            "url": "https://perplo.app/why/ANT/2026-12-28",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.tradingview.com",
-            "title": "Weekly Recap: Anthropic reports $16.96B Q3 revenue and agrees to about $44.6B Nscale deal",
-            "url": "https://www.tradingview.com/news/tradingview:9b5b0f809cfff:0-weekly-recap-anthropic-reports-16-96b-q3-revenue-and-agrees-to-about-44-6b-nscale-deal/",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "sg.tigerkickoff.com",
-            "title": "Movement Alert｜Anthropic Overnight Decline 3.06%, market digests fresh debate over AI self-improvement and governance risks",
-            "url": "https://sg.tigerkickoff.com/news/1124010213",
-            "when": "15 hours ago"
+            "source": "moby.co",
+            "title": "Barclays sees Anthropic PBC (ANT) revenue growth slowing | Moby",
+            "url": "https://moby.co/news/news-barclays-sees-anthropics-revenue-growth-slowing-to-14",
+            "when": "1 day ago"
           }
         ],
         "important": false,
         "importantReason": null,
         "latestQRevenue": 16956000000,
-        "marketCap": 2043893400000,
+        "marketCap": 2099231200000.0,
         "marketStatus": null,
         "name": "Anthropic, PBC",
         "nextEarningsDate": null,
-        "origin": "yahoo-scout",
-        "price": 155.44,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "origin": "rebuilt",
+        "price": 156.945,
+        "quoteAsOf": "2026-12-29T15:25:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 11.269,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 5,
         "spark": [
           97.17,
           88.91,
@@ -652,10 +640,10 @@
           152.91,
           157.05
         ],
-        "summary": "Anthropic reached a reported record $157.05 close, trading near 61 times trailing sales and above Barclays’ target. Rapid revenue growth is colliding with rising compute costs, competition, and questions about enterprise demand. New partnerships support Claude adoption, while upcoming results will test whether growth can justify the valuation.",
+        "summary": "Anthropic pulled a device-data module from Claude after privacy concerns, saying the fraud-prevention test reached fewer than 10% of accounts and affected Android and iPhone apps. Barclays expects revenue growth to slow from 47% in Q3 to 14% in Q4, with sales near $19.3 billion, contrasting Strong Buy support from 31 of 34 analysts. Investors watch January–February share unlocks.",
         "targetMeanPrice": 149.07689,
-        "viewMore": null,
-        "week52High": 155.99,
+        "viewMore": "ANT is trading at $156.94, up 1.81% as of Dec 29, 10:25 AM ET. Anthropic said its device-data test reached fewer than 10% of Claude accounts, and collection in its Android and iPhone apps has also stopped. Barclays estimates Q4 sales near $19.3 billion, up from $16.96 billion in Q3, even as quarter-over-quarter revenue growth slows from about 47% to about 14%. Analyst support remains broad, with 31 of 34 analysts (91.2%) underpinning a Strong Buy consensus, despite concerns cited around valuation and January–February share unlocks. Based on 5 sources.",
+        "week52High": 161.87,
         "week52Low": 73.85,
         "yieldChangeBps": null,
         "yieldPercent": null
@@ -669,47 +657,53 @@
       "snapshot": {
         "beta": 0.26181328,
         "bullets": [
-          "DZ Bank downgraded Verizon to Sell with a $43 target, the third bearish call in about two weeks after Wolfe's $46 target and a BNP Paribas Exane call.",
-          "ARYK Research rates Verizon Hold with a $54 target, noting $138 billion in 2025 revenue, 95 million postpaid subscribers, and a 45% consumer EBITDA margin versus 28% for business.",
-          "The stock gained 8.8% over one month versus 3.0% for the S&P 500, while wireless service revenue contracted through September despite a roughly 5.6% dividend yield."
+          "Management raised full-year guidance after each of the first three quarters, with free cash flow up 14.3% to $18.0 billion through September.",
+          "Verizon paid out 49% of free cash flow in dividends during the first nine months of 2026 and has increased its dividend for 20 consecutive years.",
+          "Wall Street's median 12-month price target is $50.00 across 23 analysts, while the stock's RSI was reported at 72 on Dec. 28."
         ],
-        "change": 0.2072,
-        "changePercent": 0.404,
+        "change": 0.09,
+        "changePercent": 0.1753,
         "currency": "USD",
-        "dayHigh": 51.68,
-        "dayLow": 51.35,
-        "fetchedAt": "2026-12-28T15:33:58.683Z",
-        "forwardPe": 9.679995,
+        "dayHigh": 51.47,
+        "dayLow": 51.16,
+        "fetchedAt": "2026-12-29T15:27:02.299Z",
+        "forwardPe": 9.663083,
         "headlines": [
           {
             "source": "moneyheap.ai",
-            "title": "Verizon Communications (VZ) Stock: Why It's Up and Latest News | moneyheap",
+            "title": "Verizon Communications (VZ) Stock: Why It's Moving and Latest News | moneyheap",
             "url": "https://moneyheap.ai/stocks/VZ",
-            "when": "3 days ago"
+            "when": "1 day ago"
           },
           {
-            "source": "arykresearch.com",
-            "title": "Verizon (VZ) Stock Analysis: Hold, $54 Target · ARYK Research",
-            "url": "https://arykresearch.com/companies/vz",
-            "when": "4 days ago"
+            "source": "command.verifiedinvesting.com",
+            "title": "Verizon (VZ) Triple Top at $51.66 Sets Up a Swing Short",
+            "url": "https://command.verifiedinvesting.com/vi/post/safe-haven-vz-has-been-a-rockstar-but-the-chart-is-nearing-a-sell",
+            "when": "1 day ago"
           },
           {
-            "source": "usmarketstoday.com",
-            "title": "Why Is VZ Stock Moving? Verizon Communications Price Moves & News",
-            "url": "https://usmarketstoday.com/stocks/vz/moves",
-            "when": "3 days ago"
-          },
-          {
-            "source": "pandaforecast.com",
-            "title": "Verizon (VZ) Stock Forecast for 2026, 2027, 2028. Sell or Buy Prediction",
-            "url": "https://pandaforecast.com/stock_forecasts/forecast_vz/",
+            "source": "www.fool.com",
+            "title": "The 3 Best Telecom Stocks to Buy for 2027, Whether You Want Income or Growth",
+            "url": "https://www.fool.com/investing/2026/12/29/the-3-best-telecom-stocks-to-buy-for-2027-whether-you-want-income-or-growth/",
             "when": "15 hours ago"
           },
           {
-            "source": "www.perplexity.ai",
-            "title": "Verizon Communications Inc.",
-            "url": "https://www.perplexity.ai/finance/VZ",
-            "when": "2 hours ago"
+            "source": "clearank.com",
+            "title": "Verizon (VZ) Stock Forecast & Price Target (2026)",
+            "url": "https://clearank.com/stock/verizon-vz/",
+            "when": "3 days ago"
+          },
+          {
+            "source": "tyriantrade.com",
+            "title": "How $VZ's $25 Billion Buyback Plan Aims to Grow Dividends Without Spending More Cash",
+            "url": "https://tyriantrade.com/social/home/post/45e40cb8-062e-40cd-a673-e8f5509cfa85",
+            "when": "1 day ago"
+          },
+          {
+            "source": "ezbrisk.com",
+            "title": "AI Search: Verizon Slips Modestly as Technicals Meet Buyback and Dividend Support",
+            "url": "https://ezbrisk.com/verdicts/ai-search-verizon-slips-modestly-as-technicals-meet-buyback-and-dividend-support-81f0da1b9aa449e88e2b",
+            "when": "1 day ago"
           }
         ],
         "important": false,
@@ -719,16 +713,15 @@
         "marketStatus": null,
         "name": "Verizon Communications Inc",
         "nextEarningsDate": "2027-01-28",
-        "origin": "yahoo-scout",
-        "price": 51.4972,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "origin": "rebuilt",
+        "price": 51.42,
+        "quoteAsOf": "2026-12-29T15:25:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.015,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 6,
         "spark": [
-          45.98,
           45.87,
           45.98,
           45.92,
@@ -789,11 +782,12 @@
           50.18,
           50.41,
           50.86,
-          51.29
+          51.29,
+          51.33
         ],
-        "summary": "Recent coverage presents Verizon as an income-focused telecom stock entering 2027, supported by a roughly 5.5% dividend yield and dividend payments using about 52% of free cash flow. Operating results have improved, but heavy debt, slow growth, and pending terms for an AST SpaceMobile satellite partnership remain key issues.",
+        "summary": "Verizon is holding near its 52-week high in quiet post-holiday trading after rising 26% this year, supported by a 5.5% dividend yield and free cash flow up 14.3% to $18.0 billion through September. Bulls cite its $25 billion buyback plan and 20-year dividend growth, while skeptics note a $50 median analyst target and overbought technicals before Jan. 29, 2027 earnings.",
         "targetMeanPrice": 50.31818,
-        "viewMore": null,
+        "viewMore": "VZ is trading at $51.42, up 0.18% as of Dec 29, 10:25 AM ET. Management raised full-year guidance after each of the first three quarters, with free cash flow up 14.3% to $18.0 billion through September. Verizon paid out 49% of free cash flow in dividends during the first nine months of 2026 and has increased its dividend for 20 consecutive years. Wall Street's median 12-month price target is $50.00 across 23 analysts, while the stock's RSI was reported at 72 on Dec. 28. Based on 6 sources.",
         "week52High": 51.68,
         "week52Low": 38.68,
         "yieldChangeBps": null,
@@ -808,72 +802,71 @@
       "snapshot": {
         "beta": 2.487959,
         "bullets": [
-          "Intel fell about 3% in premarket trading Monday, while Nasdaq futures lost 1.17% and S&P 500 futures slid 0.66% after a U.S. strike on Cuba added to risk-off sentiment.",
-          "At 7:57 a.m. ET, reported premarket declines included Micron at 3.3%, Nvidia and AMD at 2.6% each, and Broadcom at 1%, showing pressure across chipmakers.",
-          "Reported Chinese purchase commitments cover more than 2 million Crescent Island AI chips, but they have not become firm orders and mass production is expected no earlier than the second quarter of next year."
+          "Intel stock has fallen 51% since September 30, and Dan Niles said analysts' 2027 earnings estimates are probably too high, with shares trading at about 33x those estimates versus 10x to 18x from 2014 to 2022.",
+          "Third quarter revenue rose 21% to $16.5 billion, as data center and AI sales increased 78% to $7.3 billion while PC group sales slipped 5% to $8.1 billion.",
+          "Five law firms announced securities class actions over the past five days, while reported commitments of up to $22 billion from Alibaba, ByteDance and Tencent remain unconfirmed ahead of January 1 export rules."
         ],
-        "change": -0.065,
-        "changePercent": -0.1139,
+        "change": -0.575,
+        "changePercent": -0.9839,
         "currency": "USD",
-        "dayHigh": 57.405,
-        "dayLow": 55.91,
-        "fetchedAt": "2026-12-28T15:27:16.230Z",
-        "forwardPe": 31.78912,
+        "dayHigh": 58.21,
+        "dayLow": 57.37,
+        "fetchedAt": "2026-12-29T15:29:43.183Z",
+        "forwardPe": 32.288002,
         "headlines": [
           {
-            "source": "longbridge.com",
-            "title": "Why Is Intel Stock Falling Monday?",
-            "url": "https://longbridge.com/en/news/309882702",
+            "source": "www.tikr.com",
+            "title": "Warning for Intel Holders: 2027 Estimates Are “Probably Too High,” per Dan Niles",
+            "url": "https://www.tikr.com/blog/warning-for-intel-holders-2027-estimates-are-probably-too-high-per-dan-niles?ref=yahoofinance&tlnk=yf-261229-xwc334pq&.tsrc=rss",
             "when": "15 hours ago"
           },
           {
-            "source": "www.etasphere.com",
-            "title": "Movement Alert｜Intel Overnight Fall 3.22%, AI Chip Purchase Commitments and Supply Timing Remain in Focus",
-            "url": "https://www.etasphere.com/news/1133221335",
+            "source": "www.tradingview.com",
+            "title": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
+            "url": "https://www.tradingview.com/news/gurufocus:748d2bbdf094b:0-intel-s-data-center-sales-jumped-78-but-its-forecast-points-lower/",
+            "when": "1 day ago"
+          },
+          {
+            "source": "ai-buzz.news",
+            "title": "Why Intel has become the stock of the day — and it's not a good kind of attention",
+            "url": "https://ai-buzz.news/articles/why-intel-has-become-the-stock-of-the-day--and-its-not-a-good-kind-of-attention/",
             "when": "15 hours ago"
           },
           {
-            "source": "stocktwits.com",
-            "title": "Santa Claus Rally Faces Another Test: Trump’s China Chip Tensions, Cuba, Iran And Fed Minutes In Focus This Week",
-            "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-china-chip-export-cuba-iran-fed-minutes/cNdMIN2RaBD?.tsrc=rss",
+            "source": "tickerfury.com",
+            "title": "INTC at the Open: China chip bill puts Intel shares on the back foot",
+            "url": "https://tickerfury.com/article/intc-stock-summary-2026-12-28-open",
+            "when": "1 day ago"
+          },
+          {
+            "source": "finwire.io",
+            "title": "U.S. chip stocks claw back losses to end session higher",
+            "url": "https://finwire.io/news/stock-markets-news/us-chip-stocks-claw-back-losses-to-end-session-higher",
             "when": "15 hours ago"
           },
           {
-            "source": "signalpro.markets",
-            "title": "Why Is Intel Stock Falling Monday?",
-            "url": "https://signalpro.markets/news/why-is-intel-stock-falling-monday-aupgt",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "asymmetry.news",
-            "title": "Pre-Market Movers: Chips and Cruise Lines Fall on Dec. 28",
-            "url": "https://asymmetry.news/pre-market-movers-december-28-2026/",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "app.infer.studio",
-            "title": "INTC: 🔴 Intel is trading 3.2% down in... - OpenBell AI",
-            "url": "https://app.infer.studio/news/intc-intel-is-trading-32-down-in-pre-market-amid-renewed-us-chip-export-restriction-2026-12-28",
+            "source": "chartdetectorai.com",
+            "title": "Intel's stock drops 3% as Trump allows AI chip export restrictions to China",
+            "url": "https://chartdetectorai.com/en/markets/intel/intel-s-stock-drops-3-as-trump-allows-ai-chip-export-restrictions-to-2026-12-29",
             "when": "15 hours ago"
           }
         ],
         "important": true,
-        "importantReason": "Export-controls bill becoming law, restricting AI chip exports to China",
+        "importantReason": "U.S. AI chip export restrictions to China take effect January 1",
         "latestQRevenue": 16513000000,
         "marketCap": 303327060000,
         "marketStatus": null,
         "name": "Intel Corp",
         "nextEarningsDate": "2027-01-28",
         "origin": "rebuilt",
-        "price": 57.005,
-        "quoteAsOf": "2026-12-28T15:25:28.000Z",
+        "price": 57.865,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.209,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
         "sourcesCount": 6,
         "spark": [
-          115.93,
           120.23,
           120,
           119.33,
@@ -934,11 +927,12 @@
           59.2,
           56.87,
           58,
-          57.07
+          57.07,
+          58.44
         ],
-        "summary": "Intel faces pressure as President Trump lets the Export Controls Modernization Act of 2026 become law without his signature, tightening AI chip exports to China. Chinese commitments for over 2 million Crescent Island chips support demand, but they are not firm orders, with mass production no earlier than next year's second quarter. Wednesday's Fed meeting minutes are next.",
+        "summary": "Trump allowing tighter AI chip export rules for China to become law pressures Intel, despite reported commitments up to $22 billion. Third quarter data center sales rose 78% to $7.3 billion, but PC sales fell 5% to $8.1 billion, with weakness through mid 2027. Unconfirmed commitments leave its 33x 2027 multiple exposed before rules take effect January 1.",
         "targetMeanPrice": 86.80952,
-        "viewMore": "INTC is trading at $57.01, down 0.11% as of Dec 28, 10:25 AM ET. Intel fell about 3% in premarket trading Monday, while Nasdaq futures lost 1.17% and S&P 500 futures slid 0.66% after a U.S. strike on Cuba added to risk-off sentiment. At 7:57 a.m. ET, reported premarket declines included Micron at 3.3%, Nvidia and AMD at 2.6% each, and Broadcom at 1%, showing pressure across chipmakers. Reported Chinese purchase commitments cover more than 2 million Crescent Island AI chips, but they have not become firm orders and mass production is expected no earlier than the second quarter of next year. Based on 6 sources.",
+        "viewMore": "INTC is trading at $57.87, down 0.98% as of Dec 29, 10:26 AM ET. Intel stock has fallen 51% since September 30, and Dan Niles said analysts' 2027 earnings estimates are probably too high, with shares trading at about 33x those estimates versus 10x to 18x from 2014 to 2022. Third quarter revenue rose 21% to $16.5 billion, as data center and AI sales increased 78% to $7.3 billion while PC group sales slipped 5% to $8.1 billion. Five law firms announced securities class actions over the past five days, while reported commitments of up to $22 billion from Alibaba, ByteDance and Tencent remain unconfirmed ahead of January 1 export rules. Based on 6 sources.",
         "week52High": 142.35,
         "week52Low": 34.95,
         "yieldChangeBps": null,
@@ -953,66 +947,71 @@
       "snapshot": {
         "beta": null,
         "bullets": [
-          "Ford gained 12.1% over seven sessions through Dec. 24, including a 5.4% rise on Dec. 21 when GM gained 7.4% after Goldman Sachs forecast 20% global auto profit growth in 2027.",
-          "Penmark's Hold initiation sets a $13.18 12-month target, with bull and bear targets of $18.53 and $6.47 and $0.73 in dividends included in its 9.1% total-return estimate.",
-          "Penmark forecasts FY27 adjusted EBIT will drop $1.1 billion to $9.65 billion, while Ford Pro's $6.84 billion operating profit exceeded the group's $6.78 billion as Model e lost $4.8 billion."
+          "Ford fell 1.57% on Dec. 28, snapping a seven-day winning streak as the S&P 500 fell 0.16% and the Dow Jones Industrial Average fell 0.11%.",
+          "Ford disclosed a recall of 704,152 Escape and Bronco Sport SUVs in early December, and the stock fell 6.9% on the recall day before recovering.",
+          "The shares closed Dec. 28 29.42% below their 52-week high of $17.78 from May 29, despite climbing 15.4% from the Nov. 19 low."
         ],
-        "change": 0.15,
-        "changePercent": -2.314,
+        "change": -0.05,
+        "changePercent": -0.399,
         "currency": "USD",
-        "dayHigh": 12.7,
-        "dayLow": 12.43,
-        "fetchedAt": "2026-12-28T15:35:18.774Z",
-        "forwardPe": 6.7298493,
+        "dayHigh": 12.6,
+        "dayLow": 12.48,
+        "fetchedAt": "2026-12-29T15:27:10.140Z",
+        "forwardPe": 6.7541103,
         "headlines": [
           {
-            "source": "goldwebnexus.com",
-            "title": "Ford gains 12.1% in seven sessions, but GM rises further",
-            "url": "https://goldwebnexus.com/2026/12/26/ford-gains-12-1-in-seven-sessions-but-gm-rises-further/",
-            "when": "2 days ago"
-          },
-          {
-            "source": "www.sakustocks.com",
-            "title": "Ford Motor ($F) Stock Price, Support, Call Wall & AI Target",
-            "url": "https://www.sakustocks.com/stocks/f",
+            "source": "chartcompass.net",
+            "title": "Why is Ford Motor Company stock down? (December 28) | ChartCompass",
+            "url": "https://chartcompass.net/stocks/F",
             "when": "1 day ago"
           },
           {
-            "source": "simplywall.st",
-            "title": "Ford Motor (F) Gains From Import Ban, Is It Still 15% Undervalued?",
-            "url": "https://simplywall.st/stocks/us/automobiles/nyse-f/ford-motor/news/ford-motor-f-gains-from-import-ban-is-it-still-15-undervalue",
-            "when": "2 days ago"
+            "source": "www.ainvest.com",
+            "title": "Ford Beat Q3 and Raised Guidance. The Stock Is Still Stuck Under $13.",
+            "url": "https://www.ainvest.com/news/ford-beat-q3-and-raised-guidance-the-stock-is-still-stuck-under-13-2612/",
+            "when": "1 day ago"
           },
           {
-            "source": "penmarkresearch.com",
-            "title": "Ford (F) research report: Hold, US$13.18 target",
-            "url": "https://penmarkresearch.com/reports/f-initiation-2026-12-26",
-            "when": "2 days ago"
+            "source": "www.nexural.io",
+            "title": "F (Ford Motor Company) Stock Price, News, SEC Filings & Nexural Desk Take",
+            "url": "https://www.nexural.io/ticker/F",
+            "when": "1 day ago"
           },
           {
-            "source": "penmarkresearch.com",
-            "title": "Ford Motor (F) stock analysis: 28-page initiation, Dec 2026",
-            "url": "https://penmarkresearch.com/reports/f-initiation-2026-12-26/read",
-            "when": "2 days ago"
+            "source": "www.fool.com",
+            "title": "Ford's Big Electric Vehicle Gamble Just Got a Little More Interesting",
+            "url": "https://www.fool.com/investing/2026/12/28/ford-s-big-electric-vehicle-gamble-just-got-a-little-more-interesting/",
+            "when": "1 day ago"
+          },
+          {
+            "source": "www.perplexity.ai",
+            "title": "Ford Motor Company",
+            "url": "https://www.perplexity.ai/finance/F",
+            "when": "9 hours ago"
+          },
+          {
+            "source": "www.marketwatch.com",
+            "title": "Ford Motor Co. stock outperforms competitors despite losses on the day",
+            "url": "https://www.marketwatch.com/data-news/ford-motor-co-stock-outperforms-competitors-despite-losses-on-the-day-a65c3251-dbc84f52f0ae",
+            "when": "17 hours ago"
           }
         ],
-        "important": true,
-        "importantReason": "Import ban on Chinese automakers until 2042",
+        "important": false,
+        "importantReason": null,
         "latestQRevenue": 46082000000,
         "marketCap": null,
         "marketStatus": null,
         "name": "Ford Motor Company",
         "nextEarningsDate": "2027-02-10",
-        "origin": "yahoo-scout",
-        "price": 12.455,
-        "quoteAsOf": "2026-12-28T15:26:10.000Z",
+        "origin": "rebuilt",
+        "price": 12.5,
+        "quoteAsOf": "2026-12-29T15:26:23.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": -0.02,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · Yahoo quote + public news",
+        "sourcesCount": 6,
         "spark": [
-          12.380000114440918,
           12.300000190734863,
           12.0600004196167,
           12.270000457763672,
@@ -1075,11 +1074,12 @@
           12.520000457763672,
           12.59000015258789,
           12.75,
-          12.454999923706056
+          12.550000190734863,
+          12.499899864196776
         ],
-        "summary": "Congress passed legislation blocking Chinese vehicles from the U.S. market through at least 2042. The policy could give Ford time to reduce Model e losses, improve margins, and launch its planned $28,350 Fathom EV. Ford still faces execution risks, including a costly German plant closure and intense competition overseas.",
+        "summary": "Ford is quiet today, with no company catalyst after a seven-day winning streak snapped amid sector selling. Shares rebounded 15.4% from their Nov. 19 low after a Q3 beat and raised guidance, yet remain 2.2% below the 200-day average following a 704,152-vehicle Escape and Bronco Sport recall. Investors watch the Fathom electric pickup planned for late 2027.",
         "targetMeanPrice": 15.01632,
-        "viewMore": null,
+        "viewMore": "F is trading at $12.50, down 0.40% as of Dec 29, 10:26 AM ET. Ford fell 1.57% on Dec. 28, snapping a seven-day winning streak as the S&P 500 fell 0.16% and the Dow Jones Industrial Average fell 0.11%. Ford disclosed a recall of 704,152 Escape and Bronco Sport SUVs in early December, and the stock fell 6.9% on the recall day before recovering. The shares closed Dec. 28 29.42% below their 52-week high of $17.78 from May 29, despite climbing 15.4% from the Nov. 19 low. Based on 6 sources.",
         "week52High": 17.78,
         "week52Low": 11.05,
         "yieldChangeBps": null,
@@ -1094,53 +1094,53 @@
       "snapshot": {
         "beta": null,
         "bullets": [
-          "At 3:30 a.m. ET Monday, the 30-year Treasury yield was flat at 5.4277%, while the 2-year note yield eased 1 basis point to 4.8449%.",
-          "The iShares 20+ Year Treasury Bond ETF (TLT) was up 0.28% in the overnight session, while the iShares 7-10 Year Treasury Bond ETF (IEF) was down 0.02%.",
-          "The benchmark remains on track for its sharpest annual rise since 2022, and U.S. bond markets will close at 2 p.m. Thursday for the New Year."
+          "MarketWatch reported the 10-year yield jumped 7 basis points to 5.101% as markets priced an 82.7% chance of a 25-basis-point January Fed hike to 4.25%-4.50%.",
+          "Inflation concerns also lifted European yields, with 10-year U.K. Gilts up 8 basis points to 5.117% and German Bunds up 5.7 basis points to 3.337%.",
+          "The next demand test is the $44 billion seven-year Treasury note auction, with bidding closing at 1 p.m. ET on Tuesday, Dec. 29."
         ],
         "change": null,
         "changePercent": null,
         "currency": null,
         "dayHigh": null,
         "dayLow": null,
-        "fetchedAt": "2026-12-28T15:27:17.807Z",
+        "fetchedAt": "2026-12-29T15:27:12.354Z",
         "forwardPe": null,
         "headlines": [
           {
             "source": "finnhub.io",
             "title": "U.S. 10-Year Treasury Yield (US10Y): Financial Market Data",
             "url": "https://finnhub.io/?q=US10Y",
-            "when": "4 days ago"
+            "when": "1 day ago"
           },
           {
-            "source": "www.finflashapp.com",
-            "title": "10-year yield slips to 5.0175%, still biggest annual jump since 2022 — FinFlash",
-            "url": "https://www.finflashapp.com/news/8306ea89-b420-488c-90c8-415a7760d4d5",
+            "source": "www.marketwatch.com",
+            "title": "Treasury yields jump as investors eye more Fed hikes",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-jump-as-investors-eye-more-fed-hikes-XnyF9cIv4orbyM9umPE8",
+            "when": "3 hours ago"
+          },
+          {
+            "source": "www.wsj.com",
+            "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
+            "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180",
+            "when": "18 hours ago"
+          },
+          {
+            "source": "www.wsj.com",
+            "title": "Treasury Yields Higher Ahead of 7-Year Note Auction",
+            "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
+            "when": "1 hour ago"
+          },
+          {
+            "source": "etf.net",
+            "title": "Ten-year Treasury yield nears 5.1% before a $44 billion auction as stock futures slip",
+            "url": "https://etf.net/news/stock-futures-slip-before-bond-auction-2026-12-29",
             "when": "15 hours ago"
           },
           {
-            "source": "www.operanewsapp.com",
-            "title": "Treasury yields are slightly lower as traders return from holidays",
-            "url": "https://www.operanewsapp.com/zz/en/business/treasury-yields-are-slightly-lower-as-traders-return-from-holidays?news_id=8ee5e72e4c575b405568fd966b36b66e&news_entry_id=40f60141261228en_zz&open_type=transcoded&request_id=BUSINESS_a833351b-5ad4-47c4-bcd0-2add9f32f0f0&from=news",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "stocktwits.com",
-            "title": "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab’s Colin Martin Favors Bonds In 2027",
-            "url": "https://stocktwits.com/news-articles/markets/equity/robin-brooks-sees-limited-treasury-yield-upside-from-fed-pivot-schwab-s-colin-martin-favors-bonds-in-2027/cNdMfPvRa9P",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "ttmgoal.com",
-            "title": "Treasury Yields Fall After U.S. Attacks Cuba",
-            "url": "https://ttmgoal.com/news/2694418802",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.stockmaster.app",
-            "title": "StocksTracker",
-            "url": "https://www.stockmaster.app/market/articles/305146",
-            "when": "15 hours ago"
+            "source": "www.morningstar.com",
+            "title": "10-Year Treasury Yield Rises to 5.035% — Data Talk",
+            "url": "https://www.morningstar.com/news/dow-jones/202612284200/10-year-treasury-yield-rises-to-5035-data-talk",
+            "when": "1 day ago"
           }
         ],
         "important": false,
@@ -1157,9 +1157,8 @@
         "revenueGrowthYoy": null,
         "revenuePeriodEnd": null,
         "sourceLabel": "Rebuilt in Yahoo Scout format · yield from public news",
-        "sourcesCount": 6,
+        "sourcesCount": 5,
         "spark": [
-          5.239999771118164,
           5.255000114440918,
           5.293000221252441,
           5.236999988555908,
@@ -1222,15 +1221,16 @@
           5.011000156402588,
           5.0279998779296875,
           5.0279998779296875,
-          5.02400016784668
+          5.035999774932861,
+          5.059999942779541
         ],
-        "summary": "Treasury yields edged lower after Christmas, with one report linking the decline to U.S. attacks on Cuba; the 30-year yielded 5.4277% and 2-year 4.8449%. The benchmark remains on track for its sharpest annual rise since 2022, though Robin Brooks sees limited upside and Schwab's Colin Martin favors bonds in 2027, before Thursday's 2 p.m. bond close.",
+        "summary": "Treasury yields are pushing higher as investors price an 82.7% chance of a 25-basis-point Federal Reserve hike in January, to 4.25%-4.50%, amid higher oil prices and inflation concerns. Improved risk appetite is reducing safe-haven demand, though Monday's steadiness after the Cuba strike shows caution persists. Next is today's 1 p.m. ET $44 billion seven-year note auction.",
         "targetMeanPrice": null,
-        "viewMore": "The 10-year Treasury yield is 5.02%, down 0.8 basis points as of Dec 28, 10:27 AM ET. At 3:30 a.m. ET Monday, the 30-year Treasury yield was flat at 5.4277%, while the 2-year note yield eased 1 basis point to 4.8449%. The iShares 20+ Year Treasury Bond ETF (TLT) was up 0.28% in the overnight session, while the iShares 7-10 Year Treasury Bond ETF (IEF) was down 0.02%. The benchmark remains on track for its sharpest annual rise since 2022, and U.S. bond markets will close at 2 p.m. Thursday for the New Year. Based on 6 sources.",
+        "viewMore": "The 10-year Treasury yield is 5.06%, up 2.3 basis points as of Dec 29, 10:27 AM ET. MarketWatch reported the 10-year yield jumped 7 basis points to 5.101% as markets priced an 82.7% chance of a 25-basis-point January Fed hike to 4.25%-4.50%. Inflation concerns also lifted European yields, with 10-year U.K. Gilts up 8 basis points to 5.117% and German Bunds up 5.7 basis points to 3.337%. The next demand test is the $44 billion seven-year Treasury note auction, with bidding closing at 1 p.m. ET on Tuesday, Dec. 29. Based on 5 sources.",
         "week52High": null,
         "week52Low": null,
-        "yieldChangeBps": -0.8,
-        "yieldPercent": 5.024
+        "yieldChangeBps": 2.3,
+        "yieldPercent": 5.058
       }
     },
     {
@@ -1241,72 +1241,71 @@
       "snapshot": {
         "beta": 0.20904118,
         "bullets": [
-          "GLD closed Dec. 24 at $332.44, up 0.34% on holiday volume of 2.89 million shares, before early Dec. 28 trading pushed gold toward multi-month lows.",
-          "The fund's latest holdings were 1,036.93 tonnes as of Dec. 24, with the next print due after Monday's session.",
-          "Spot gold fell nearly 1% on Monday and fluctuated around $3,600 per ounce as rate-hike expectations and a stronger dollar weighed on prices."
+          "GLD closed Monday down 1.03% on volume of 5.78 million shares as elevated real Treasury yields and rate-hike expectations pressured precious metals.",
+          "Gold is heading for its biggest annual drop since 2013, down more than 16% in 2026 after falling over 30% from a late-January intraday record above $5,500 an ounce.",
+          "The Federal Reserve's preferred inflation gauge reached 3.8% in November, well above its 2% target, while a Bloomberg dollar gauge slipped 0.1% as spot gold rebounded Tuesday."
         ],
-        "change": -3.73,
-        "changePercent": -1.122,
+        "change": -2.76,
+        "changePercent": -0.8389,
         "currency": "USD",
-        "dayHigh": 329.28,
-        "dayLow": 328.05,
-        "fetchedAt": "2026-12-28T15:35:42.855Z",
+        "dayHigh": 328.9,
+        "dayLow": 326.15,
+        "fetchedAt": "2026-12-29T15:27:52.664Z",
         "forwardPe": null,
         "headlines": [
           {
             "source": "moneyheap.ai",
-            "title": "SPDR Gold Shares (GLD) Stock: Why It's Up and Latest News | moneyheap",
+            "title": "SPDR Gold Shares (GLD) Stock: Why It's Down and Latest News | moneyheap",
             "url": "https://moneyheap.ai/stocks/GLD",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.heygotrade.com",
+            "title": "Why Is Gold Going Up? Spot Price Rebounds 0.5% to $3,612",
+            "url": "https://www.heygotrade.com/en/news/why-is-gold-going-up/",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.tipranks.com",
+            "title": "Gold Traded Like a Stock in 2026 as Rate Hikes and Selloffs Hit Safe-Haven Appeal",
+            "url": "https://www.tipranks.com/news/gold-traded-like-a-stock-in-2026-as-rate-hikes-and-selloffs-hit-safe-haven-appeal",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "insiderbuying.com",
+            "title": "Year-End Flows Show Commodities Retreating as Equities Hold Ground",
+            "url": "https://insiderbuying.com/insights/topic-etf-2026-12-29",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "chartcompass.net",
+            "title": "Why is SPDR Gold Shares down? (December 28) | ChartCompass",
+            "url": "https://chartcompass.net/stocks/GLD",
             "when": "1 day ago"
           },
           {
-            "source": "www.goldwiki.org",
-            "title": "GLD Opens the Week Lower at $328.80 in the Premarket, and Its Holdings Still Read 1,036.93 Tonnes",
-            "url": "https://www.goldwiki.org/news/gld-premarket-32880-holdings-103693-december-28.html",
+            "source": "financebuzz.com",
+            "title": "The US Struck Cuba and Gold Dropped - What It Means for Retirees Holding GLD",
+            "url": "https://financebuzz.com:443/news/gold-fell-cuba-strike-gld",
             "when": "15 hours ago"
-          },
-          {
-            "source": "www.futunn.com",
-            "title": "SPDR Gold ETF (GLD)",
-            "url": "https://www.futunn.com/en/etfs/GLD-US?chain_id=IqzM7wYvXZwJzR.1lig6co&global_content=%7B%22promote_id%22%3A13765,%22sub_promote_id%22%3A24,%22f%22%3A%22www.futuhk.com%2Fblog%2Fdetail-how-to-invest-gold-etf-103-260877003%22%7D",
-            "when": "2 hours ago"
-          },
-          {
-            "source": "stocktwits.com",
-            "title": "Trump’s Cuba ‘Precision Strike’ Sends SPY, QQQ, DIA, GLD Lower, While USO Rises – Retail Braces For More Market Volatility",
-            "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-gold-oil-uso-trump-us-strike-cuba-market-reaction/cNdMh4WRa9X",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "testnet.bybit.com",
-            "title": "SPDR Gold Shares • Robinhood Token (GLD) Price Today: Live Chart & Market Cap | Bybit",
-            "url": "https://testnet.bybit.com/en/price/spdr-gold-shares-robinhood-token/",
-            "when": "2 days ago"
-          },
-          {
-            "source": "www.tradingview.com",
-            "title": "GLD ETF Price and Chart — AMEX:GLD — TradingView",
-            "url": "https://www.tradingview.com/symbols/AMEX-GLD/?aff_id=109505&aff_sub=gld&source=investingold",
-            "when": "11 days ago"
           }
         ],
-        "important": true,
-        "importantReason": "Trump announces Cuba precision strike",
+        "important": false,
+        "importantReason": null,
         "latestQRevenue": null,
         "marketCap": null,
         "marketStatus": null,
         "name": "SPDR Gold Shares",
         "nextEarningsDate": null,
-        "origin": "yahoo-scout",
-        "price": 328.71,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "origin": "rebuilt",
+        "price": 326.26,
+        "quoteAsOf": "2026-12-29T15:25:17.000Z",
         "revenueCurrency": null,
         "revenueGrowthYoy": null,
         "revenuePeriodEnd": null,
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 6,
         "spark": [
-          382.89,
           380.84,
           382.76,
           380.14,
@@ -1367,11 +1366,12 @@
           331.29,
           329.68,
           331.31,
-          332.44
+          332.44,
+          329.02
         ],
-        "summary": "GLD tracks gold and fell 1.04% today as higher Treasury yields and a stronger dollar weighed on the metal. Gold had declined more than 30% from its January 2026 record by December 25, while GLD held $121.2 billion in assets and charges a 0.40% annual expense ratio.",
+        "summary": "Gold's Tuesday rebound is not reversing a bruising 2026, as elevated real Treasury yields and expected further rate hikes keep pressuring non-yielding bullion. Spot gold reached $3,612.37 an ounce after Monday's 1.3% fall, remains down more than 16% this year, and sits over 30% below January's record above $5,500. Safe-haven demand helps, but 3.8% November inflation keeps policy headwinds dominant.",
         "targetMeanPrice": null,
-        "viewMore": null,
+        "viewMore": "GLD is trading at $326.26, down 0.84% as of Dec 29, 10:25 AM ET. GLD closed Monday down 1.03% on volume of 5.78 million shares as elevated real Treasury yields and rate-hike expectations pressured precious metals. Gold is heading for its biggest annual drop since 2013, down more than 16% in 2026 after falling over 30% from a late-January intraday record above $5,500 an ounce. The Federal Reserve's preferred inflation gauge reached 3.8% in November, well above its 2% target, while a Bloomberg dollar gauge slipped 0.1% as spot gold rebounded Tuesday. Based on 6 sources.",
         "week52High": 509.7,
         "week52Low": 313.96,
         "yieldChangeBps": null,
@@ -1386,47 +1386,47 @@
       "snapshot": {
         "beta": 0.7628201,
         "bullets": [
-          "Simply Wall St raised IBM's modeled fair value to $276.35 from $263.52 on Dec. 26, a $12.83 or 4.9% increase.",
-          "IBM added $56 a share, or 24.5%, from its Nov. 18 close of $228.53 through Dec. 24, adding roughly $53 billion in market value.",
-          "ARYK Research rates IBM Hold with a $256 target, noting a 29% rally from Oct. 6 to Dec. 24 while analysts raised 2027 EPS forecasts by just 0.8%."
+          "IBM closed at $281.79 on Dec. 28, down 0.96% on 2.29 million shares, while peers rose a median 0.7% and coverage identified no clear company-specific driver.",
+          "ARYK Research rates IBM Hold with a $256 target, noting revenue of about $70 billion in the four quarters ended in September.",
+          "The stock's three-year return is 89.03%, and it sits 14% below its all-time high of $332.46 set June 2, 2026, according to TheStreet."
         ],
-        "change": -0.2,
-        "changePercent": -0.0703,
+        "change": 1.32,
+        "changePercent": 0.4684,
         "currency": "USD",
-        "dayHigh": 284.59,
-        "dayLow": 282.15,
-        "fetchedAt": "2026-12-28T15:36:20.246Z",
-        "forwardPe": 21.433672,
+        "dayHigh": 285.1999,
+        "dayLow": 281.54,
+        "fetchedAt": "2026-12-29T15:26:45.367Z",
+        "forwardPe": 21.339018,
         "headlines": [
           {
-            "source": "www.ainvest.com",
-            "title": "IBM's Fair-Value Bump Added $13 a Share. The Stock Added $56.",
-            "url": "https://www.ainvest.com/news/ibms-fair-value-bump-added-13-a-share-the-stock-added-56-2612/",
-            "when": "2 days ago"
+            "source": "moneyheap.ai",
+            "title": "IBM Stock: Why It's Down and Latest News | moneyheap",
+            "url": "https://moneyheap.ai/stocks/IBM",
+            "when": "1 day ago"
+          },
+          {
+            "source": "www.morningedgeletter.com",
+            "title": "IBM Stock Edges Higher as Quantum Dreams and Wall Street Cheerleaders Take Center Stage",
+            "url": "https://www.morningedgeletter.com/stock-market-news/80263/ibm-stock-edges-higher-as-quantum-dreams-and-wall-street-cheerleaders-take-center-stage",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.thestreet.com",
+            "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+            "url": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "chartcompass.net",
+            "title": "Why is International Business Machines stock down? (December 28) | ChartCompass",
+            "url": "https://chartcompass.net/stocks/IBM",
+            "when": "1 day ago"
           },
           {
             "source": "arykresearch.com",
             "title": "IBM Stock Analysis: Hold, $256 Target · ARYK Research",
             "url": "https://arykresearch.com/companies/ibm",
-            "when": "2 days ago"
-          },
-          {
-            "source": "bullrunflash.com",
-            "title": "IBM’s rally outpaces its earnings outlook as investors weigh quantum plans",
-            "url": "https://bullrunflash.com/2026/12/26/ibms-rally-outpaces-its-earnings-outlook-as-investors-weigh-quantum-plans/",
-            "when": "2 days ago"
-          },
-          {
-            "source": "www.tradingview.com",
-            "title": "Weekly Recap: IBM files mixed shelf registration and Josh Brown buys IBM",
-            "url": "https://www.tradingview.com/news/tradingview:19832f6b4a700:0-weekly-recap-ibm-files-mixed-shelf-registration-and-josh-brown-buys-ibm/",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "deeptechcapitalreview.com",
-            "title": "IBM quantum revenue forecasts lift analyst fair value",
-            "url": "https://deeptechcapitalreview.com/article/ibm-quantum-revenue-forecasts-lift-analyst-fair-value",
-            "when": "2 days ago"
+            "when": "3 days ago"
           }
         ],
         "important": false,
@@ -1436,16 +1436,15 @@
         "marketStatus": null,
         "name": "International Business Machines Corp",
         "nextEarningsDate": "2027-01-27",
-        "origin": "yahoo-scout",
-        "price": 284.33,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "origin": "rebuilt",
+        "price": 283.11,
+        "quoteAsOf": "2026-12-29T15:25:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.047,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 5,
         "spark": [
-          219.99,
           219.93,
           225.62,
           222.64,
@@ -1506,11 +1505,12 @@
           281.44,
           280.76,
           280.08,
-          284.53
+          284.53,
+          281.79
         ],
-        "summary": "IBM’s latest coverage centers on its quantum-computing roadmap, AI-security partnerships, and software-led earnings power. The company combines a profitable core business with emerging growth options, although premium valuation, uneven software trends, debt, and slow quantum commercialization remain key considerations.",
+        "summary": "IBM is quiet post-holiday, with focus on quantum and post-quantum encryption after Josh Brown said Dec. 22 he bought shares and Jim Cramer echoed 'buy, buy, buy.' Skeptics cite a 29% rally from Oct. 6 to Dec. 24 versus 0.8% higher 2027 EPS forecasts and a $256 Hold target. Earnings arrive Jan. 27, 2027; consensus EPS $4.63.",
         "targetMeanPrice": 276.35376,
-        "viewMore": null,
+        "viewMore": "IBM is trading at $283.11, up 0.47% as of Dec 29, 10:25 AM ET. IBM closed at $281.79 on Dec. 28, down 0.96% on 2.29 million shares, while peers rose a median 0.7% and coverage identified no clear company-specific driver. ARYK Research rates IBM Hold with a $256 target, noting revenue of about $70 billion in the four quarters ended in September. The stock's three-year return is 89.03%, and it sits 14% below its all-time high of $332.46 set June 2, 2026, according to TheStreet. Based on 5 sources.",
         "week52High": 332.46,
         "week52Low": 199.19,
         "yieldChangeBps": null,
@@ -1525,46 +1525,46 @@
       "snapshot": {
         "beta": 1.064209,
         "bullets": [
-          "Microsoft is down 1.3% in 2026, compared with Amazon's 21.1% gain and Alphabet's 7.1% decline, according to TIKR.",
-          "GuruFocus puts Microsoft's trailing price-to-earnings ratio at 24.37 times, below its five-year median of 32.6, and gives it a GF Score of 99 out of 100.",
-          "CEO Satya Nadella urged on December 27 that AI agents be treated as an internal security risk at Microsoft, which GuruFocus valued at $3.47 trillion in market capitalization."
+          "Wells Fargo analyst Michael Turrin has a Street-high $750 Buy target, compared with a $635.32 Wall Street consensus target cited in coverage.",
+          "Citi trimmed its Microsoft target to $650 from $680 while keeping a Buy rating, citing outages among its concerns.",
+          "Microsoft's contract backlog is $677 billion, with Azure growth cited at 48% in support of the bullish case."
         ],
-        "change": -1.65,
-        "changePercent": -0.3536,
+        "change": -1.195,
+        "changePercent": -0.2577,
         "currency": "USD",
-        "dayHigh": 467.08,
-        "dayLow": 461.62,
-        "fetchedAt": "2026-12-28T15:26:37.879Z",
-        "forwardPe": 19.159788,
+        "dayHigh": 465.3,
+        "dayLow": 460.95,
+        "fetchedAt": "2026-12-29T15:27:38.426Z",
+        "forwardPe": 19.053297,
         "headlines": [
           {
-            "source": "www.tradingview.com",
-            "title": "US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus",
-            "url": "https://www.tradingview.com/news/stocktwits:6a9910d6c094b:0-us-strike-on-cuba-weighs-on-stocks-nvda-smci-msft-skhy-in-focus/",
+            "source": "tickerfury.com",
+            "title": "Today's MSFT Stock Summary: Spending Forecasts Take Center Stage",
+            "url": "https://tickerfury.com/article/msft-stock-summary-2026-12-29",
             "when": "15 hours ago"
           },
           {
-            "source": "www.gurufocus.com",
-            "title": "MSFT Stock: Citi Lowers Target to $650, Keeps Buy Rating",
-            "url": "https://www.gurufocus.com/news/9272821/msft-stock-citi-lowers-target-to-650-keeps-buy-rating",
+            "source": "chipdispatch.com",
+            "title": "Microsoft Falls 10% in Three Months as Wells Fargo Sees 60% Upside",
+            "url": "https://chipdispatch.com/articles/microsoft-falls-10-in-three-months-as-wells-fargo-sees-60-upside",
             "when": "15 hours ago"
           },
           {
-            "source": "www.tikr.com",
-            "title": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
-            "url": "https://www.tikr.com/blog/microsoft-is-down-1-3-in-2026-despite-48-azure-growth-januarys-report-must-show-capex-pays",
-            "when": "1 day ago"
+            "source": "www.perplexity.ai",
+            "title": "Microsoft Corporation Stock Price: Quote, Forecast, Splits & News (MSFT)",
+            "url": "https://www.perplexity.ai/finance/MSFT",
+            "when": "9 hours ago"
           },
           {
-            "source": "blockchain.news",
-            "title": "Microsoft (MSFT) Stock Price Prediction: Citi trims target to $650 as MSFT holds above $460 support",
-            "url": "https://blockchain.news/news/20261228-price-prediction-target-msft-citi-trims-to-650-as-msft",
+            "source": "www.fool.com",
+            "title": "Prediction: This Will Be the Best-Performing \"Magnificent Seven\" Stock in 2027 | The Motley Fool",
+            "url": "https://www.fool.com/investing/2026/12/29/prediction-this-will-be-the-best-performing-magnificent-seven-stock-in-2027/",
             "when": "15 hours ago"
           },
           {
-            "source": "www.gurufocus.com",
-            "title": "MSFT: Nadella Says AI Agents Pose Internal Security Risks",
-            "url": "https://www.gurufocus.com/news/9272813/msft-nadella-says-ai-agents-pose-internal-security-risks",
+            "source": "tickerfury.com",
+            "title": "MSFT at the Close: Slips 0.63% as SpaceX Spending Forecast Weighs",
+            "url": "https://tickerfury.com/article/msft-stock-summary-2026-12-28-close",
             "when": "1 day ago"
           }
         ],
@@ -1576,15 +1576,14 @@
         "name": "Microsoft Corporation",
         "nextEarningsDate": "2027-01-27",
         "origin": "rebuilt",
-        "price": 464.98,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "price": 462.535,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.188,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
         "sourcesCount": 4,
         "spark": [
-          508.96,
           512.9,
           512.8,
           517.53,
@@ -1645,11 +1644,12 @@
           458.76,
           458.91,
           460.21,
-          466.63
+          466.63,
+          463.73
         ],
-        "summary": "Citi kept its Buy rating but cut Microsoft's target to $650 from $680, about 22 times fiscal 2029 earnings. Azure grew 48% as September-quarter revenue rose 19% to $92.3 billion, yet capital spending more than doubled to $39.4 billion and free cash flow fell 27%. Late January's report must deliver guided 49%-50% Azure growth without another cash-flow squeeze.",
+        "summary": "Microsoft is in focus as AI spending forecasts dominate, with CFO Amy Hood guiding to more than $50 billion in second-quarter spending, mostly on GPUs, and Morgan Stanley saying SpaceX could outspend it in U.S. capital spending in 2027. Bulls cite a $677 billion backlog and 48% Azure growth; skeptics worry returns lag that bill.",
         "targetMeanPrice": 635.32465,
-        "viewMore": "MSFT is trading at $464.98, down 0.35% as of Dec 28, 10:24 AM ET. Microsoft is down 1.3% in 2026, compared with Amazon's 21.1% gain and Alphabet's 7.1% decline, according to TIKR. GuruFocus puts Microsoft's trailing price-to-earnings ratio at 24.37 times, below its five-year median of 32.6, and gives it a GF Score of 99 out of 100. CEO Satya Nadella urged on December 27 that AI agents be treated as an internal security risk at Microsoft, which GuruFocus valued at $3.47 trillion in market capitalization. Based on 4 sources.",
+        "viewMore": "MSFT is trading at $462.54, down 0.26% as of Dec 29, 10:26 AM ET. Wells Fargo analyst Michael Turrin has a Street-high $750 Buy target, compared with a $635.32 Wall Street consensus target cited in coverage. Citi trimmed its Microsoft target to $650 from $680 while keeping a Buy rating, citing outages among its concerns. Microsoft's contract backlog is $677 billion, with Azure growth cited at 48% in support of the bullish case. Based on 4 sources.",
         "week52High": 559.15,
         "week52Low": 349.2,
         "yieldChangeBps": null,
@@ -1664,72 +1664,65 @@
       "snapshot": {
         "beta": 2.6178336,
         "bullets": [
-          "The lowest analyst target cited is $500, with every analyst target reportedly still above the stock's premarket level.",
-          "AMD's third-quarter data-center revenue rose 97% year over year to $8.5 billion, out of $13.4 billion in total revenue.",
-          "Shares are down 26% from their October peak heading into 2027 and have recently dropped out of the $1 trillion club."
+          "AMD fell as low as $464.93 at 7:20 a.m. ET Monday, down 3.4% premarket, before closing up 0.63% at $484.13 versus Thursday's $481.10.",
+          "OpenAI holds a warrant for up to 160 million AMD shares at $0.01 each, valued at $77.5 billion at Monday's close, with full vesting requiring purchases of 6 gigawatts of Instinct chips.",
+          "AMD has gained 124.54% over the past 12 months but is down 26% from its peak and recently dropped out of the $1 trillion market-value club, according to the reports."
         ],
-        "change": -8.245,
-        "changePercent": -1.7138,
+        "change": -3.1606,
+        "changePercent": -0.6528,
         "currency": "USD",
-        "dayHigh": 476.07,
-        "dayLow": 467.79,
-        "fetchedAt": "2026-12-28T15:38:54.117Z",
-        "forwardPe": 26.789396,
+        "dayHigh": 483.75,
+        "dayLow": 474.5,
+        "fetchedAt": "2026-12-29T15:27:34.442Z",
+        "forwardPe": 27.251537,
         "headlines": [
+          {
+            "source": "chipdispatch.com",
+            "title": "AMD Erases 3.4% Premarket Drop to Close at $484.13",
+            "url": "https://chipdispatch.com/articles/amd-erases-3-4-premarket-drop-to-close-at-484-13",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.morningedgeletter.com",
+            "title": "AMD Stock Slips as Washington's AI Chip Export Crackdown Spooks Semis",
+            "url": "https://www.morningedgeletter.com/stock-market-news/80266/amd-stock-slips-as-washingtons-ai-chip-export-crackdown-spooks-semis",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.fool.com",
+            "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills?",
+            "url": "https://www.fool.com/investing/2026/12/28/advanced-micro-devices-amd-stock-down-26-heading-2027-buy-dip-run-hills/",
+            "when": "1 day ago"
+          },
+          {
+            "source": "aiincontext.com",
+            "title": "OpenAI’s AMD Warrant Could Be Worth $77.5 Billion",
+            "url": "https://aiincontext.com/articles/openai-s-1-6m-warrant-could-be-worth-77-5b-in-amd-stock",
+            "when": "15 hours ago"
+          },
           {
             "source": "financefeeds.com",
             "title": "AMD Stock $469: Chip Curbs to Become Law, Lowest Target $500",
             "url": "https://financefeeds.com/amd-stock-469-monday-chip-curbs-to-become-law-bull-513-bear-463/",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "chipdispatch.com",
-            "title": "Chip stocks fall as export bill heads to law; Nasdaq futures drop 1%",
-            "url": "https://chipdispatch.com/articles/chip-export-bill-and-cuba-strike-knock-nasdaq-futures-1-lower",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.tipranks.com",
-            "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket on December 28. Here’s Why",
-            "url": "https://www.tipranks.com/news/chip-stocks-sandisk-micron-nvidia-and-amd-are-falling-in-premarket-on-december-28-heres-why",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "fourweekmba.com",
-            "title": "AMD Stock (AMD) Down 2.6% Early; China Buys $21M a Day",
-            "url": "https://fourweekmba.com/amd-stock-premarket-december-28-2026-china-buys-21-million-a-day/",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.jrhisse.com",
-            "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills?",
-            "url": "https://www.jrhisse.com/en/news/6a95752f-1372-4a4a-bd02-a52b8770944b",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "longbridge.com",
-            "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into… | Longbridge",
-            "url": "https://longbridge.com/en/news/309876415",
-            "when": "15 hours ago"
+            "when": "1 day ago"
           }
         ],
         "important": true,
-        "importantReason": "China chip-export curbs set to become law",
+        "importantReason": "Chip export bill set to become law unsigned",
         "latestQRevenue": 13377000000,
         "marketCap": 789046000000,
         "marketStatus": null,
         "name": "Advanced Micro Devices, Inc.",
         "nextEarningsDate": "2027-02-02",
-        "origin": "yahoo-scout",
-        "price": 472.855,
-        "quoteAsOf": "2026-12-28T15:25:28.000Z",
+        "origin": "rebuilt",
+        "price": 480.9694,
+        "quoteAsOf": "2026-12-29T15:25:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.447,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 5,
         "spark": [
-          607.57,
           611.76,
           615.73,
           633.91,
@@ -1790,11 +1783,12 @@
           504.94,
           475.64,
           487.62,
-          481.1
+          481.1,
+          484.13
         ],
-        "summary": "AMD’s AI data-center momentum remains the central story, with third-quarter data-center revenue reaching $8.5 billion, up 97% year over year. Tighter China chip restrictions, elevated valuation, and execution against AMD’s $17 billion quarterly revenue forecast remain the main investor concerns.",
+        "summary": "Washington's AI chip export bill is set to become law without President Trump's signature, pressuring AMD despite Monday's late rebound. Bulls cite the lowest analyst target at $500 and OpenAI's 6-gigawatt Instinct commitment tied to $60 billion-plus in revenue; bears warn the stock is 26% below its peak at a high valuation heading into 2027.",
         "targetMeanPrice": 643.3347,
-        "viewMore": null,
+        "viewMore": "AMD is trading at $480.97, down 0.65% as of Dec 29, 10:25 AM ET. AMD fell as low as $464.93 at 7:20 a.m. ET Monday, down 3.4% premarket, before closing up 0.63% at $484.13 versus Thursday's $481.10. OpenAI holds a warrant for up to 160 million AMD shares at $0.01 each, valued at $77.5 billion at Monday's close, with full vesting requiring purchases of 6 gigawatts of Instinct chips. AMD has gained 124.54% over the past 12 months but is down 26% from its peak and recently dropped out of the $1 trillion market-value club, according to the reports. Based on 5 sources.",
         "week52High": 658.52,
         "week52Low": 188.22,
         "yieldChangeBps": null,
@@ -1809,52 +1803,46 @@
       "snapshot": {
         "beta": 0.3154073,
         "bullets": [
-          "Third-quarter revenue was $24.40 billion, up 38.6%, while non-GAAP EPS of $7.48 beat the $6.67 estimate for a fifth consecutive EPS beat.",
-          "Analysts rate Lilly a buy at 25 firms versus sell at 2 firms, with a $1,531.43 Wall Street consensus target and a $1,539.25 model target.",
-          "Lilly is scheduled to report earnings on February 3, 2027, when analysts' consensus EPS estimate is $11.17, and it is also preparing to lower prices on two diabetes drugs on Friday."
+          "In a Phase 3 trial among patients without type 2 diabetes, retatrutide produced average weight loss of 28.9%, compared with 23.5% for Zepbound, and Lilly plans a U.S. filing in the first quarter of 2027.",
+          "Wells Fargo raised its Lilly price target from $1,500 to $1,700, while GuruFocus puts its GF Value at $1,669.99 with a GF Score of 93/100.",
+          "Analysts' consensus EPS estimate for the February 3, 2027 earnings report is $11.17, after Lilly raised 2026 revenue guidance in October to $91.0–$92.0 billion."
         ],
-        "change": -3.26,
-        "changePercent": -0.2415,
+        "change": -4.71,
+        "changePercent": -0.3499,
         "currency": "USD",
-        "dayHigh": 1352.45,
-        "dayLow": 1340.0742,
-        "fetchedAt": "2026-12-28T15:26:40.274Z",
-        "forwardPe": 26.466099,
+        "dayHigh": 1351.965,
+        "dayLow": 1338.61,
+        "fetchedAt": "2026-12-29T15:27:35.555Z",
+        "forwardPe": 26.366669,
         "headlines": [
           {
-            "source": "chartdetectorai.com",
-            "title": "Eli Lilly's stock rises 1.55% to $1,349.81 amid strategic investments and approvals.",
-            "url": "https://chartdetectorai.com/en/markets/eli-lilly/eli-lilly-s-stock-rises-1-55-to-1-349-81-amid-strategic-investments-2026-12-28",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "briefly.co",
-            "title": "Eli Lilly is Up 25%, With 25 Buys and 2 Sells, and a $1,530+ Consensus Target",
-            "url": "https://briefly.co/anchor/Business/story/eli-lilly-is-up-25-with-25-buys-and-2-sells-and-a-1530-consensus-target",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "gemseconomy.com",
-            "title": "Five drugmakers outpaced their industry in 2026. What could drive sales in 2027?",
-            "url": "https://gemseconomy.com/2026/12/28/five-drugmakers-outpaced-their-industry-in-2026-what-could-drive-sales-in-2027/",
-            "when": "15 hours ago"
-          },
-          {
             "source": "moneyheap.ai",
-            "title": "Eli Lilly and Company (LLY) Stock: Why It's Up and Latest News | moneyheap",
+            "title": "Eli Lilly and Company (LLY) Stock: Why It's Down and Latest News | moneyheap",
             "url": "https://moneyheap.ai/stocks/LLY",
-            "when": "3 days ago"
+            "when": "1 day ago"
           },
           {
-            "source": "www.tsport.io",
-            "title": "Eli Lilly & Co. on 28 December 2026: news and analysis",
-            "url": "https://www.tsport.io/eli-lilly-lly-stock-price/news/2026-12-28",
+            "source": "www.fool.com",
+            "title": "Great News for Eli Lilly Investors Heading Into 2027",
+            "url": "https://www.fool.com/investing/2026/12/29/great-news-for-eli-lilly-investors-heading-into-2027/",
             "when": "15 hours ago"
           },
           {
-            "source": "www.tradingview.com",
-            "title": "Weight-Loss Wars Heat Up Ahead Of 2027 — NVO, LLY, GPCR, ABBV And AMGN Lead Biotech’s Year-End Watchlist",
-            "url": "https://www.tradingview.com/news/stocktwits:a3bf3bb68094b:0-weight-loss-wars-heat-up-ahead-of-2027-nvo-lly-gpcr-abbv-and-amgn-lead-biotech-s-year-end-watchlist/",
+            "source": "www.gurufocus.com",
+            "title": "Eli Lilly and (LLY) Falls 0.3%, GF Score 93/100",
+            "url": "https://www.gurufocus.com/news/9273652/eli-lilly-and-lly-falls-03-gf-score-93100",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "easyfinancelive.com",
+            "title": "Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance",
+            "url": "https://easyfinancelive.com/news/e7d4f3b0-9148-492a-99ad-65001c08ca8b",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "mfam.com.au",
+            "title": "[BUY] Eli Lilly (NYSE: LLY) - Obesity Pipeline Depth",
+            "url": "https://mfam.com.au/research-us/eli-lilly-lly/",
             "when": "15 hours ago"
           }
         ],
@@ -1866,15 +1854,14 @@
         "name": "Eli Lilly and Company",
         "nextEarningsDate": "2027-02-03",
         "origin": "rebuilt",
-        "price": 1346.55,
-        "quoteAsOf": "2026-12-28T15:24:28.000Z",
+        "price": 1341.53,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.386,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
-        "sourcesCount": 6,
+        "sourcesCount": 5,
         "spark": [
-          1184.63,
           1157.08,
           1149.85,
           1142.85,
@@ -1935,11 +1922,12 @@
           1314.47,
           1321.72,
           1329.23,
-          1349.81
+          1349.81,
+          1346.24
         ],
-        "summary": "Japan's approval of Lilly's oral obesity drug Foundayo and its increased $18 billion Lebanon, Indiana investment are in focus, alongside 25 analyst buys versus 2 sells and a $1,531.43 consensus target. Bulls cite 46.4% nine-month revenue growth, but skeptics note coming price cuts and two medicines providing about 65% of sales; earnings follow February 3, 2027.",
+        "summary": "Eli Lilly is quiet in light post-holiday trading as investors weigh competitive obesity-drug launches against its European weight-loss pill rollout, following FDA approval of Foundayo for type 2 diabetes on December 11 and European approval December 16. Bulls cite raised 2026 revenue guidance of $91.0–$92.0 billion, while skeptics watch competition; next catalyst is February 3, 2027 earnings.",
         "targetMeanPrice": 1531.4257,
-        "viewMore": "LLY is trading at $1346.55, down 0.24% as of Dec 28, 10:24 AM ET. Third-quarter revenue was $24.40 billion, up 38.6%, while non-GAAP EPS of $7.48 beat the $6.67 estimate for a fifth consecutive EPS beat. Analysts rate Lilly a buy at 25 firms versus sell at 2 firms, with a $1,531.43 Wall Street consensus target and a $1,539.25 model target. Lilly is scheduled to report earnings on February 3, 2027, when analysts' consensus EPS estimate is $11.17, and it is also preparing to lower prices on two diabetes drugs on Friday. Based on 6 sources.",
+        "viewMore": "LLY is trading at $1341.53, down 0.35% as of Dec 29, 10:26 AM ET. In a Phase 3 trial among patients without type 2 diabetes, retatrutide produced average weight loss of 28.9%, compared with 23.5% for Zepbound, and Lilly plans a U.S. filing in the first quarter of 2027. Wells Fargo raised its Lilly price target from $1,500 to $1,700, while GuruFocus puts its GF Value at $1,669.99 with a GF Score of 93/100. Analysts' consensus EPS estimate for the February 3, 2027 earnings report is $11.17, after Lilly raised 2026 revenue guidance in October to $91.0–$92.0 billion. Based on 5 sources.",
         "week52High": 1475.25,
         "week52Low": 850.51,
         "yieldChangeBps": null,
@@ -1954,66 +1942,59 @@
       "snapshot": {
         "beta": 1.536187,
         "bullets": [
-          "Flight 16 deployed 24 Starlink satellites, and both recovered Starship stages will be reflown.",
-          "Q3 connectivity revenue was $5.2 billion, up 69%, while capital spending reached $19.6 billion versus $9.6 billion in operating cash flow.",
-          "Jefferies started coverage on December 24 with a Buy rating and $210 target, while Goldman Sachs reaffirmed Buy and a $245 twelve-month target."
+          "Short interest reached 3.9% of free float, up roughly 50% from a month earlier and 24% on the week, with shares short rising from roughly 125 million in early December to just above 206 million by Christmas.",
+          "Elon Musk said Tuesday that SpaceX pays Nvidia the same price for chips as other buyers, as the shares held a 12% December gain despite pressure on AI stocks from the chip export bill.",
+          "On December 28, volume was 42.08% below average and the shares ended 31.54% below their 52-week high, with no company-specific cause identified in sources reviewed."
         ],
-        "change": -1.73,
-        "changePercent": -1.115,
+        "change": 2.505,
+        "changePercent": 1.6217,
         "currency": "USD",
-        "dayHigh": 156.75,
-        "dayLow": 152.48,
-        "fetchedAt": "2026-12-28T15:27:10.645Z",
-        "forwardPe": 46.17715,
+        "dayHigh": 157.6399,
+        "dayLow": 152.9,
+        "fetchedAt": "2026-12-29T15:28:49.767Z",
+        "forwardPe": 47.35991,
         "headlines": [
           {
-            "source": "tickerfury.com",
-            "title": "Today's SPCX Stock Summary: Goldman Keeps $245 Target After Starship Catches",
-            "url": "https://tickerfury.com/article/spcx-stock-summary-2026-12-28",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.tikr.com",
-            "title": "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside From Here",
-            "url": "https://www.tikr.com/blog/spacex-just-caught-an-entire-starship-stifel-sees-45-upside-from-here",
-            "when": "1 day ago"
-          },
-          {
-            "source": "tradivore.com",
-            "title": "SpaceX Stock $155: Jefferies Starts at $210, 4 Sessions Left",
-            "url": "https://tradivore.com/spacex-stock-155-jefferies-starts-at-210-4-sessions-left/",
-            "when": "15 hours ago"
-          },
-          {
             "source": "www.tradingview.com",
-            "title": "Weekly Recap: SpaceX recovers both Starship stages and reports $14.6B Q3 revenue",
-            "url": "https://www.tradingview.com/news/tradingview:22630e4925213:0-weekly-recap-spacex-recovers-both-starship-stages-and-reports-14-6b-q3-revenue/",
+            "title": "SpaceX Stock Rebounds 35%: Is SPCX Reversing?",
+            "url": "https://www.tradingview.com/chart/SPCX/T2faxJq2-SpaceX-Stock-Rebounds-35-Is-SPCX-Reversing/",
             "when": "15 hours ago"
           },
           {
-            "source": "simplywall.st",
-            "title": "What Is Drawing Attention To Space Exploration Technologies (SPCX)?",
-            "url": "https://simplywall.st/stocks/us/telecom/nasdaq-spcx/space-exploration-technologies/news/what-is-drawing-attention-to-space-exploration-technologies",
+            "source": "news.dropstab.com",
+            "title": "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price",
+            "url": "https://news.dropstab.com/aggregator/m7spuj1e-spacex-stock-usd154-musk-says-no-special-nvidia-chip-price",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "www.heygotrade.com",
+            "title": "SpaceX Stock (SPCX) Falls 0.4% to $154.47 (Dec 28)",
+            "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-29-2026/",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "ortex.news",
+            "title": "SpaceX Shorts Surge as Borrow Stays Cheap",
+            "url": "https://ortex.news/articles/251969/spacex-shorts-surge-as-borrow-stays-cheap",
             "when": "15 hours ago"
           }
         ],
-        "important": true,
-        "importantReason": "First full Starship recovery; Stifel target raised to $225",
+        "important": false,
+        "importantReason": null,
         "latestQRevenue": 14575000000,
         "marketCap": 2107102000000,
         "marketStatus": null,
         "name": "Space Exploration Technologies Corp",
         "nextEarningsDate": "2027-02-09",
         "origin": "rebuilt",
-        "price": 153.42,
-        "quoteAsOf": "2026-12-28T15:25:28.000Z",
+        "price": 156.975,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 1.614,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
-        "sourcesCount": 5,
+        "sourcesCount": 4,
         "spark": [
-          149.24,
           150.86,
           148.07,
           158.96,
@@ -2074,11 +2055,12 @@
           151.77,
           150.35,
           154.91,
-          155.15
+          155.15,
+          154.47
         ],
-        "summary": "SpaceX recovered both Starship stages for the first time on Flight 16, prompting Stifel to raise its target to $225 from $190 while Goldman kept $245 and Jefferies started at $210. Bulls cite Q3 revenue up 161% to $14.6 billion, beating $12.7 billion consensus; bears note $19.6 billion capex, roughly double operating cash flow. Next: reflight and late-January Q4 results.",
+        "summary": "SpaceX is extending its rebound after completing Starship's 16th test flight on December 22, standing about 37% above November's $113 low and above its $141.06 120-day moving average. Bulls cite Starlink expansion, but short interest has climbed to 3.9% of free float, leaving expected 2027 commercial growth as the next test.",
         "targetMeanPrice": 254.104,
-        "viewMore": "SPCX is trading at $153.42, down 1.11% as of Dec 28, 10:25 AM ET. Flight 16 deployed 24 Starlink satellites, and both recovered Starship stages will be reflown. Q3 connectivity revenue was $5.2 billion, up 69%, while capital spending reached $19.6 billion versus $9.6 billion in operating cash flow. Jefferies started coverage on December 24 with a Buy rating and $210 target, while Goldman Sachs reaffirmed Buy and a $245 twelve-month target. Based on 5 sources.",
+        "viewMore": "SPCX is trading at $156.97, up 1.62% as of Dec 29, 10:26 AM ET. Short interest reached 3.9% of free float, up roughly 50% from a month earlier and 24% on the week, with shares short rising from roughly 125 million in early December to just above 206 million by Christmas. Elon Musk said Tuesday that SpaceX pays Nvidia the same price for chips as other buyers, as the shares held a 12% December gain despite pressure on AI stocks from the chip export bill. On December 28, volume was 42.08% below average and the shares ended 31.54% below their 52-week high, with no company-specific cause identified in sources reviewed. Based on 4 sources.",
         "week52High": 225.64,
         "week52Low": 104.83,
         "yieldChangeBps": null,
@@ -2093,72 +2075,71 @@
       "snapshot": {
         "beta": 1.211869,
         "bullets": [
-          "On December 28, 2026, Google DeepMind began rolling out safeguards for its two latest Gemini models, Carbon and Neon, to prevent use in breaking widely used encryption.",
-          "GuruFocus cited a GF Value of $282.00 and called the shares 3.9% overvalued, while TradingView said November and December selling repeatedly tested the $270-$280 support zone without a sustained break below it.",
-          "A new class action lawsuit alleges misleading disclosures tied to Alphabet's June 2026 stock offerings, adding a legal overhang alongside concerns about heavy capital spending and wider credit spreads."
+          "Alphabet's third-quarter 2026 revenue rose 25% year over year to $127.6 billion, with Google Cloud revenue reaching $30.7 billion, up 103%.",
+          "Alphabet trades at 20.4 times forward earnings, below its 10-year average of 24.4 times, while analysts expect earnings per share to grow at least 20% in each of the next two years.",
+          "Utah regulators approved up to $6.1 billion in incentives for a new Google data center, even as investors question the payoff from roughly $200 billion in capital expenditure."
         ],
-        "change": -4.6575,
-        "changePercent": -1.6105,
+        "change": -1.88,
+        "changePercent": -0.6579,
         "currency": "USD",
-        "dayHigh": 285.895,
-        "dayLow": 283.04,
-        "fetchedAt": "2026-12-28T15:28:39.857Z",
-        "forwardPe": 18.401836,
+        "dayHigh": 286.2,
+        "dayLow": 283.325,
+        "fetchedAt": "2026-12-29T15:28:09.835Z",
+        "forwardPe": 18.329027,
         "headlines": [
           {
-            "source": "www.gurufocus.com",
-            "title": "GOOGL: Google Adds Gemini Safeguards Against Crypto Breaking",
-            "url": "https://www.gurufocus.com/news/9272886/googl-google-adds-gemini-safeguards-against-crypto-breaking",
+            "source": "tickerfury.com",
+            "title": "GOOGL at the Open: Shares Slip as Hacker Takes Gemini Model Code",
+            "url": "https://tickerfury.com/article/googl-stock-summary-2026-12-29-open",
             "when": "15 hours ago"
           },
           {
-            "source": "www.tipranks.com",
-            "title": "Alphabet Stock Is Trending Lower in Overnight Trading Even as DeepMind Tightens Gemini Encryption Rules",
-            "url": "https://www.tipranks.com/news/alphabet-stock-is-trending-lower-in-overnight-trading-even-as-deepmind-tightens-gemini-encryption-rules",
+            "source": "tickerfury.com",
+            "title": "Today's GOOGL Stock Summary: AI Spending Doubts and Chip Curbs Weigh on Alphabet",
+            "url": "https://tickerfury.com/article/googl-stock-summary-2026-12-29",
             "when": "15 hours ago"
           },
           {
-            "source": "www.gurufocus.com",
-            "title": "GOOGL Limits Gemini From Cracking Encryption in New Policy",
-            "url": "https://www.gurufocus.com/news/9272837/googl-limits-gemini-from-cracking-encryption-in-new-policy",
+            "source": "finance.biggo.com",
+            "title": "Alphabet Shares Trade 20% Below Berkshire's Entry Price as Analysts See 2027 Rebound",
+            "url": "https://finance.biggo.com/news/fde45aee-699c-481f-8817-442d7bc35b25",
             "when": "15 hours ago"
           },
           {
             "source": "www.tradingview.com",
-            "title": "GOOGL: Is the $270 Floor Finally Holding?",
-            "url": "https://www.tradingview.com/chart/GOOGL/B8wjhsSd-GOOGL-Is-the-270-Floor-Finally-Holding/",
+            "title": "GOOGL at $290: AI growth is real, but cash flow is the test",
+            "url": "https://www.tradingview.com/chart/GOOGL/8ugyCDcR-GOOGL-at-290-AI-growth-is-real-but-cash-flow-is-the-test/",
             "when": "15 hours ago"
           },
           {
-            "source": "www.google.com",
-            "title": "Alphabet Inc Class C",
-            "url": "https://www.google.com/finance/quote/GOOG:BMV?sei=yEYta52ZBtebtOUPkLfWiQc&sgst=1798129352_AeR99znc-Iwu22DHP39viF1FWVtbN-4coV28i1atCJziXoGWtQ",
-            "when": "3 days ago"
+            "source": "www.tikr.com",
+            "title": "Alphabet Has “Never Been This Cheap.” Its Cloud and TPU Growth Make That Hard to Justify",
+            "url": "https://www.tikr.com/blog/alphabet-has-never-been-this-cheap-its-cloud-and-tpu-growth-make-that-hard-to-justify?ref=yahoofinance&tlnk=yf-261229-x3jg9xvg&.tsrc=rss",
+            "when": "15 hours ago"
           },
           {
-            "source": "chartdetectorai.com",
-            "title": "Alphabet's stock rises 1.21% to $292.91 amid AI safeguards and legal challenges.",
-            "url": "https://chartdetectorai.com/en/markets/alphabet-google/alphabet-s-stock-rises-1-21-to-292-91-amid-ai-safeguards-and-legal-2026-12-28",
-            "when": "15 hours ago"
+            "source": "www.marketdash.com",
+            "title": "Alphabet's Monday Slump: Chip Export Jitters, AI Spending Doubts, and a $130 Billion TPU Bet",
+            "url": "https://www.marketdash.com/stock-market-news/80212/alphabets-monday-slump-chip-export-jitters-ai-spending-doubts-and-a-130-billion-tpu-bet",
+            "when": "1 day ago"
           }
         ],
-        "important": false,
-        "importantReason": null,
+        "important": true,
+        "importantReason": "Gemini model code breach disclosed",
         "latestQRevenue": 127577000000,
         "marketCap": 3601035500000,
         "marketStatus": null,
         "name": "Alphabet Inc.",
         "nextEarningsDate": "2027-02-03",
         "origin": "yahoo-scout",
-        "price": 284.5425,
-        "quoteAsOf": "2026-12-28T15:26:31.000Z",
+        "price": 283.88,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.247,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourcesCount": 7,
         "spark": [
-          337.32,
           340.74,
           334.93,
           340.35,
@@ -2219,11 +2200,12 @@
           285.87,
           286.02,
           285.5,
-          289.2
+          289.2,
+          285.76
         ],
-        "summary": "Alphabet faces a proposed $2.5 million fine involving Waymo rides for unaccompanied minors. Investors are also weighing AI infrastructure spending, lower free cash flow, and the limited practical difference between GOOG and GOOGL shares.",
+        "summary": "Alphabet’s latest investment case centers on Google Cloud growth, a reported $561 billion backlog, expanding Gemini usage, and faster Search queries. The bullish outlook faces rising capital spending, potential dilution, negative free cash flow, and weaker monetization from AI-powered searches.",
         "targetMeanPrice": 389.86667,
-        "viewMore": null,
+        "viewMore": "GOOG was down 0.69% to $283.78 as of 10:24 a.m. ET Tuesday, Dec. 29, during the regular session. Coverage points to concerns about rising AI spending and how quickly AI features can be monetized; Alphabet’s latest reported quarter also showed strong growth, with Q3 2026 revenue up 25% year over year to $127.6 billion.\n\nIn that quarter, Google Cloud revenue rose 103% to $30.7 billion, while capital expenditures were $51.4 billion and free cash flow was negative $9.1 billion. Management said infrastructure investment and inventory build were pressuring cash flow, and that lower monetization in AI Mode was affecting Search revenue growth.",
         "week52High": 408.61,
         "week52Low": 259,
         "yieldChangeBps": null,
@@ -2238,66 +2220,65 @@
       "snapshot": {
         "beta": 0.9245761,
         "bullets": [
-          "Taiwan's TAIEX closed December 28 at 37,870.34, down 169.68 points, after falling nearly 832 points intraday to 37,208.29 and briefly reclaiming 38,000.",
-          "Foreign investors bought NT$1.5 billion on December 28, while TSMC closed flat in Taiwan as institutional investors were net buyers.",
-          "TSMC's November revenue was NT$561.91 billion, up 63.5% year on year, and revenue for the first 11 months of 2026 rose 45.3%."
+          "The TAIEX rose 904.10 points, or 2.39%, to 38,774.44 on NT$527.17 billion turnover, with foreigners net buying NT$22.44 billion for a fourth session.",
+          "TSMC's Taiwan shares rose 0.94% to NT$2,140, trailing both the TAIEX and the TWSE semiconductor index's 1.88% gain, while MediaTek jumped NT$200 to NT$3,675.",
+          "TSMC's U.S.-listed shares recovered from a nearly 2% drop on December 28 to close down 0.02%, and reports point to 5%–10% advanced-manufacturing price increases in 2027 ahead of December sales on January 8 and fourth-quarter results on January 14."
         ],
-        "change": -4.4216,
-        "changePercent": -1.2702,
+        "change": -2.03,
+        "changePercent": -0.5833,
         "currency": "USD",
-        "dayHigh": 345.4,
-        "dayLow": 341.385,
-        "fetchedAt": "2026-12-28T15:29:21.754Z",
-        "forwardPe": 14.670304,
+        "dayHigh": 347.7,
+        "dayLow": 345.2701,
+        "fetchedAt": "2026-12-29T15:29:28.424Z",
+        "forwardPe": 14.771169,
         "headlines": [
           {
-            "source": "taipeiclosingbell.com",
-            "title": "TAIEX Slips Below 38,000 After 1,000-Point Swing on US Chip Export Bill; TSMC Closes Flat as Institutions Net Buy",
-            "url": "https://taipeiclosingbell.com/taiex-slips-below-38000-us-export-controls-tsmc-flat-2026-12-28/",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "diesignal.com",
-            "title": "Taiwan Stocks Swing 530 Points as Chip Export Control Act Takes Effect",
-            "url": "https://diesignal.com/articles/530-point-swing-taiwan-stocks-whipsaw-as-chip-export-law-takes-effect",
-            "when": "15 hours ago"
-          },
-          {
             "source": "taipeiticker.com",
-            "title": "TAIEX −170 to 37,870, Foreigners Buy NT$1.5B | Dec 28 Taipei Ticker",
-            "url": "https://taipeiticker.com/en/2026-12-28-pm.html",
+            "title": "TAIEX +904 to 38,774, Foreigners Buy NT$22.4B | Dec 29 Taipei Ticker",
+            "url": "https://taipeiticker.com/en/2026-12-29-pm.html",
             "when": "15 hours ago"
           },
           {
-            "source": "news.uurl.ws",
-            "title": "TAIEX Reverses Sharply After Dropping 832 Points; Weighted Heavyweight TSMC Surges to NT$2,130",
-            "url": "https://news.uurl.ws/en/tw-stocks/twse-intraday-rebound-tsmc-2130-1179500001.html",
+            "source": "taipeiclosingbell.com",
+            "title": "TAIEX Jumps 904 Points to Reclaim 38,000 as All Three Institutions Buy; MediaTek and ABF Substrates Lead",
+            "url": "https://taipeiclosingbell.com/taiex-jumps-904-points-reclaims-38000-institutions-buy-mediatek-abf-2026-12-29/",
             "when": "15 hours ago"
           },
           {
-            "source": "blockchain.news",
-            "title": "TSMC (TSM) Stock Price Prediction: AI-driven sales keep TSMC above support, but sellers still press near $348",
-            "url": "https://blockchain.news/news/20261228-price-prediction-tsm-ai-driven-sales-keep-tsmc-above",
+            "source": "www.markets-apac.com",
+            "title": "TSMC Stock Ends Flat as US Chip Curbs Loom | Markets.com",
+            "url": "https://www.markets-apac.com/news/tsmc-stock-us-chip-export-curbs/",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "finance.biggo.com",
+            "title": "Taiwan Stocks Surge 904 Points to Reclaim 38,000 Level as Electronics Heavyweights Lead Rebound",
+            "url": "https://finance.biggo.com/news/ccd2dc0e-06a9-40aa-ace8-efedf6460ff6",
+            "when": "15 hours ago"
+          },
+          {
+            "source": "closelook.net",
+            "title": "AI Trade — Taiwan +2.4%, Kospi +1.9%, SOXX Holds Its Line",
+            "url": "https://closelook.net/morning-10/2026-12-29/",
             "when": "15 hours ago"
           }
         ],
         "important": true,
-        "importantReason": "US chip export controls law taking effect",
+        "importantReason": "Tighter U.S. chip export controls becoming law",
         "latestQRevenue": 1494243000000,
         "marketCap": null,
         "marketStatus": null,
         "name": "Taiwan Semiconductor Manufacturing Company Limited",
         "nextEarningsDate": "2027-01-14",
         "origin": "yahoo-scout",
-        "price": 343.6884,
-        "quoteAsOf": "2026-12-28T15:25:28.000Z",
+        "price": 346,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "TWD",
         "revenueGrowthYoy": 0.509,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourcesCount": 7,
         "spark": [
-          456.94,
           456.19,
           459.2,
           472.78,
@@ -2358,11 +2339,12 @@
           358.04,
           347.09,
           349.85,
-          348.11
+          348.11,
+          348.03
         ],
-        "summary": "TSMC enters 2027 with strong AI-chip demand and 63.5% November revenue growth. Analysts expect current-quarter EPS (earnings per share) to rise 64.7% year over year, while geopolitical tensions around Taiwan remain a major risk. TSM was down 1.07% today as investors weighed political uncertainty against the company's growth outlook.",
+        "summary": "TSMC remains supported by strong artificial-intelligence chip demand, while reports suggest advanced-chip prices could rise 5% to 10% in early 2027. Export restrictions, Taiwan-related political risks, U.S. expansion costs, and uncertainty around 2027 spending remain key investor concerns. The company’s next major catalyst is its January 14 quarterly report and 2027 outlook.",
         "targetMeanPrice": 592.09296,
-        "viewMore": null,
+        "viewMore": "TSM was down 0.60% to $345.95 as of 10:24 a.m. ET Tuesday, Dec. 29, during the regular session. Reports of possible 5%–10% price increases for advanced chips in early 2027 and a tougher export-policy backdrop were cited alongside the decline; the reported pricing plans are unconfirmed.\n\nThe move came as the broader market and semiconductor sector also slipped, though less than TSM. In its fiscal Q3 2026 results, TSMC reported $46.7 billion in revenue, up 16.2% sequentially, and guided to $52.3 billion–$54.3 billion in fiscal Q4 revenue.",
         "week52High": null,
         "week52Low": null,
         "yieldChangeBps": null,
@@ -2377,52 +2359,52 @@
       "snapshot": {
         "beta": 0.41666302,
         "bullets": [
-          "Toyota and Lexus hybrid sales grew 8.3% to 2.45 million vehicles in April–September 2026, while half-year net income rose 26.1% to ¥2.24 trillion.",
-          "Management expects U.S. tariffs to cost about ¥1.1 trillion in the fiscal year to March 2027, alongside guidance for ¥3.9 trillion operating income and basic EPS of ¥299.95.",
-          "Reuters reported on December 24 that Toyota is in talks with Nissan on engine collaboration and hybrid technology supply, while Honda has approached Nissan for a possible capital tie-up."
+          "Toyota raised its operating-income forecast for the fiscal year ending March 2027 by ¥500 billion to ¥3.9 trillion, after first-half operating income rose 9.2% year over year to ¥2.19 trillion.",
+          "Capital returns included a completed December tender offer for 108.75 million shares at ¥2,725 per share and a buyback authorization of up to ¥1.3 trillion running through August.",
+          "A December 29 report put the U.S. tariff hit to Toyota's income at ¥1,380 billion, or about $23 million a day; separately, the yen had weakened to a five-month low near 162.9 per dollar."
         ],
-        "change": -3.59,
-        "changePercent": -1.6213,
+        "change": -0.17,
+        "changePercent": -0.0776,
         "currency": "USD",
-        "dayHigh": 218.7498,
-        "dayLow": 217.37,
-        "fetchedAt": "2026-12-28T15:29:59.491Z",
-        "forwardPe": 13.804816,
+        "dayHigh": 219.44,
+        "dayLow": 218.71,
+        "fetchedAt": "2026-12-29T15:30:35.115Z",
+        "forwardPe": 13.865653,
         "headlines": [
           {
             "source": "www.nexural.io",
             "title": "TM (Toyota Motor Corporation) Stock Price, News, SEC Filings & Nexural Desk Take",
             "url": "https://www.nexural.io/ticker/TM",
-            "when": "4 days ago"
+            "when": "1 day ago"
           },
           {
-            "source": "stockanalysis.com",
-            "title": "Toyota Motor (TM) Stock Price, Chart & News",
-            "url": "https://Stockanalysis.com/stocks/tm/",
-            "when": "2 days ago"
+            "source": "www.tradingview.com",
+            "title": "Weekly Recap: Toyota raises income forecast and discusses engine cooperation with Nissan",
+            "url": "https://www.tradingview.com/news/tradingview:a27e49321762a:0-weekly-recap-toyota-raises-income-forecast-and-discusses-engine-cooperation-with-nissan/",
+            "when": "1 day ago"
           },
           {
-            "source": "picks.utilarium.app",
-            "title": "Toyota Motor (TM) stock: price, dividend, analyst rating",
-            "url": "https://picks.utilarium.app/company/TM/",
-            "when": "4 days ago"
+            "source": "www.perplexity.ai",
+            "title": "Toyota Motor Corporation",
+            "url": "https://www.perplexity.ai/finance/TM",
+            "when": "8 hours ago"
           },
           {
-            "source": "admiralmarkets.com",
-            "title": "Toyota Stock (TM): Hybrids Grow, ¥1.1tn Tariff Bill Bites",
-            "url": "https://admiralmarkets.com/education/articles/shares/toyota-stock-tm",
-            "when": "5 days ago"
+            "source": "tickeron.com",
+            "title": "Toyota Motor Corporation (TM) Stock Analysis: Hybrid Momentum and Buybacks Support a Steady 30-Day Advance",
+            "url": "https://tickeron.com/ticker/TM/",
+            "when": "21 days ago"
           },
           {
-            "source": "marketcrew.ai",
-            "title": "Toyota Motor (TM) stock analysis, December 24, 2026: bullish outlook on short‑term upside | MarketCrew",
-            "url": "https://marketcrew.ai/reports/TM/2026-12-24/toyota-motor-corporation-analysis-a319a6e1",
-            "when": "4 days ago"
+            "source": "www.geopoliticsalpha.com",
+            "title": "US Tariffs Cut Toyota (TM) Income by ¥1,380B: $23M a Day",
+            "url": "https://www.geopoliticsalpha.com/news/us-tariffs-cut-toyota-tm-income-by-1-380b-23m-a-day-8822ac87-34e8-47f8-80d6-b922a6f92ff4",
+            "when": "15 hours ago"
           },
           {
-            "source": "newscrawler.org",
-            "title": "Toyota says all-solid-state EV batteries are on track for 2027–2028",
-            "url": "https://newscrawler.org/en/e/toyota-says-all-solid-state-ev-batteries-coming/",
+            "source": "tiblio.com",
+            "title": "TM Stock: Toyota Motor Corporation ADR Price & Analysis",
+            "url": "https://tiblio.com/research/tickers/TM",
             "when": "1 day ago"
           }
         ],
@@ -2434,15 +2416,14 @@
         "name": "TOYOTA MOTOR CORPORATION",
         "nextEarningsDate": "2027-02-04",
         "origin": "yahoo-scout",
-        "price": 217.84,
-        "quoteAsOf": "2026-12-28T15:25:28.000Z",
+        "price": 218.91,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "JPY",
         "revenueGrowthYoy": 0.086,
         "revenuePeriodEnd": "2026-09-30",
         "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourcesCount": 7,
         "spark": [
-          186.71,
           183.1,
           183.34,
           181.49,
@@ -2503,11 +2484,12 @@
           217.56,
           221.12,
           222.05,
-          221.43
+          221.43,
+          219.08
         ],
-        "summary": "Toyota plans to produce nearly 10 million vehicles in 2027, with hybrids supplying most growth. The company also faces weaker China sales, yen-related uncertainty, factory-transition risks, and unresolved Nissan cooperation talks.",
+        "summary": "Toyota plans near-record 10 million vehicles in 2027, led by hybrids, while its Motomachi overhaul adds execution risk. Nissan cooperation talks could expand Toyota’s hybrid reach, but details remain unconfirmed. Analyst signals conflict: a 1.38 average brokerage recommendation contrasts with Zacks Rank #5 after a 0.3% earnings-estimate reduction.",
         "targetMeanPrice": 238.07802,
-        "viewMore": null,
+        "viewMore": "Toyota Motor (TM) is trading at $218.80, down 0.13% so far today as of 10:24 a.m. ET on Dec. 29. The move is modest and broadly in line with a softer market: the S&P 500 was down 0.21% and the Consumer Cyclical sector was down 0.25%.\n\nRecent coverage has focused on Toyota’s manufacturing plans and possible cooperation with Nissan. A Dec. 26 report described a Motomachi plant overhaul centered on AI, robotics and updated production processes; a Dec. 23 report said Toyota and Nissan were discussing engine procurement cooperation and a possible capital alliance, citing unnamed sources. Neither item was identified as a direct cause of today’s move.",
         "week52High": null,
         "week52Low": null,
         "yieldChangeBps": null,
@@ -2522,72 +2504,65 @@
       "snapshot": {
         "beta": 2.3474352,
         "bullets": [
-          "The proposal would add 750 million authorized shares, with board approval on December 11 and the definitive proxy filed December 23 ahead of the February 4, 2027 shareholder meeting.",
-          "Broader risk aversion added pressure Monday, with Nasdaq futures down 1.03% and S&P 500 futures down 0.59% amid U.S. chip export restriction concerns.",
-          "From September 25 to December 24, Super Micro fell about 36% versus a roughly 4% S&P 500 decline, even as September-quarter sales rose almost 300% from a year earlier."
+          "Super Micro filed its proxy on December 23 seeking approval for 750 million additional authorized shares, raising the total by 75% from 1 billion to 1.75 billion ahead of a February 4 vote.",
+          "President Trump said on December 27 that he would let the bill tightening AI chip exports to China become law without his signature on January 1, bringing location checks, remote-access rules and tougher penalties for server builders.",
+          "Super Micro's sales are up 156.5% in a year, but its debt is 1.3 times its cash, with the next earnings report scheduled for February 2, 2027."
         ],
-        "change": -0.775,
-        "changePercent": -2.7999,
+        "change": 0.05,
+        "changePercent": 0.1871,
         "currency": "USD",
-        "dayHigh": 27.09,
-        "dayLow": 26.442,
-        "fetchedAt": "2026-12-28T15:30:36.879Z",
-        "forwardPe": 3.849149,
+        "dayHigh": 27.13,
+        "dayLow": 26.645,
+        "fetchedAt": "2026-12-29T15:28:36.177Z",
+        "forwardPe": 3.8255737,
         "headlines": [
           {
-            "source": "www.tradingview.com",
-            "title": "Why Is SMCI Down 7% Overnight?",
-            "url": "https://www.tradingview.com/news/stocktwits:21ad0e748094b:0-why-is-smci-down-7-overnight/",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.morningedgeletter.com",
-            "title": "Super Micro's Monday Slide: Export Curbs, Cuba Strikes, and a 75% Share Increase",
-            "url": "https://www.morningedgeletter.com/stock-market-news/80184/super-micros-monday-slide-export-curbs-cuba-strikes-and-a-75-share-increase",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "card-benefits-tracker-188878564876.us-central1.run.app",
-            "title": "Super Micro shares drop about 7% overnight as plan to lift authorized shares to 1.75B fans dilution fears",
-            "url": "https://card-benefits-tracker-188878564876.us-central1.run.app/moves/2026-12-28-super-micro-shares-drop-dilution-fears-share-authorization",
-            "when": "15 hours ago"
-          },
-          {
-            "source": "www.nexural.io",
-            "title": "SMCI (Super Micro Computer, Inc.) Stock Price, News, SEC Filings & Nexural Desk Take",
-            "url": "https://www.nexural.io/ticker/SMCI",
+            "source": "forwardfutureinvest.pages.dev",
+            "title": "Super Micro Falls 7% as a 750-Million-Share Request Spooks Investors",
+            "url": "https://forwardfutureinvest.pages.dev/posts/super-micro-falls-7-on-750-million-share-request",
             "when": "1 day ago"
           },
           {
-            "source": "perplo.app",
-            "title": "Why Supermicro (SMCI) fell 5.25% on December 28, 2026 | Perplo",
-            "url": "https://perplo.app/why/SMCI/2026-12-28",
-            "when": "15 hours ago"
+            "source": "www.tikr.com",
+            "title": "Super Micro Falls 4% as Trump Lets Chip Bill Become Law: “Bad and Dangerous”",
+            "url": "https://www.tikr.com/blog/super-micro-falls-4-as-trump-lets-chip-bill-become-law-bad-and-dangerous",
+            "when": "1 day ago"
           },
           {
-            "source": "www.trefis.com",
-            "title": "Super Micro Stock Fell As Its Sales Target Rose",
-            "url": "https://www.trefis.com/stock/smci/articles/638953/super-micro-stock-fell-as-its-sales-target-rose/2026-12-28",
+            "source": "www.stockjabber.com",
+            "title": "Super Micro Computer, Inc. (SMCI) Stock",
+            "url": "https://www.stockjabber.com/company/SMCI",
+            "when": "1 day ago"
+          },
+          {
+            "source": "www.marketdash.com",
+            "title": "Super Micro's Monday Slide: Export Curbs, Cuba Strikes, and a 75% Share Increase",
+            "url": "https://www.marketdash.com/stock-market-news/80184/super-micros-monday-slide-export-curbs-cuba-strikes-and-a-75-share-increase",
+            "when": "1 day ago"
+          },
+          {
+            "source": "theinference.org",
+            "title": "Super Micro fell 4% after Trump said he would let the chip export bill become law",
+            "url": "https://theinference.org/article/super-micro-falls-4-as-chip-export-law-lands-on-server-builders-and-a-750-million-share-request",
             "when": "15 hours ago"
           }
         ],
         "important": true,
-        "importantReason": "Plan to raise authorized shares 75% to 1.75 billion, raising dilution fears",
+        "importantReason": "Chip-export law and proposed 75% authorized-share increase",
         "latestQRevenue": 19945832000,
         "marketCap": 18309438000,
         "marketStatus": null,
         "name": "Super Micro Computer Inc",
         "nextEarningsDate": "2027-02-02",
-        "origin": "yahoo-scout",
-        "price": 26.905,
-        "quoteAsOf": "2026-12-28T15:25:28.000Z",
+        "origin": "rebuilt",
+        "price": 26.78,
+        "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 2.975,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
-        "sourcesCount": null,
+        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
+        "sourcesCount": 5,
         "spark": [
-          41.02,
           41.07,
           41.92,
           43.69,
@@ -2648,11 +2623,12 @@
           26.45,
           25.98,
           27.4,
-          27.68
+          27.68,
+          26.73
         ],
-        "summary": "Super Micro proposed expanding authorized shares by 75%, raising dilution concerns before a February shareholder vote. Strong AI-server demand and a $72 billion–$82 billion long-term sales target contrast with negative operating cash flow, thin margins, debt, and heavy reliance on one customer.",
+        "summary": "Super Micro faces two pressures: a December 23 proxy seeking 750 million additional authorized shares, lifting the total 75% to 1.75 billion, and a chip-export law due January 1 imposing location checks and tougher penalties. Bulls cite 156.5% sales growth, while skeptics worry about dilution and debt at 1.3 times cash before February 2, 2027 earnings.",
         "targetMeanPrice": 43.06667,
-        "viewMore": null,
+        "viewMore": "SMCI is trading at $26.78, up 0.19% as of Dec 29, 10:26 AM ET. Super Micro filed its proxy on December 23 seeking approval for 750 million additional authorized shares, raising the total by 75% from 1 billion to 1.75 billion ahead of a February 4 vote. President Trump said on December 27 that he would let the bill tightening AI chip exports to China become law without his signature on January 1, bringing location checks, remote-access rules and tougher penalties for server builders. Super Micro's sales are up 156.5% in a year, but its debt is 1.3 times its cash, with the next earnings report scheduled for February 2, 2027. Based on 5 sources.",
         "week52High": 51.4,
         "week52Low": 19.48,
         "yieldChangeBps": null,
