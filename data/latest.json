@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "asOf": "2026-12-29",
-  "generatedAt": "2026-12-29T15:32:30Z",
+  "generatedAt": "2026-12-29T15:41:13Z",
   "source": "Muse space yahoo-scout-daily (getDashboard)",
   "status": {
     "asOf": "2026-12-29T15:29:43.222Z",
@@ -87,7 +87,7 @@
     "runningUntil": null
   },
   "verification": {
-    "checkedAt": "2026-12-29T15:31:25.145Z",
+    "checkedAt": "2026-12-29T15:40:48.621Z",
     "failures": [],
     "passed": 18,
     "repaired": [],
@@ -135,7 +135,7 @@
         "currency": "USD",
         "dayHigh": 134.55,
         "dayLow": 131.795,
-        "fetchedAt": "2026-12-29T15:26:54.880Z",
+        "fetchedAt": "2026-12-29T15:33:01.455Z",
         "forwardPe": 22.237926,
         "headlines": [
           {
@@ -176,14 +176,14 @@
         "marketStatus": null,
         "name": "Cisco Systems Inc",
         "nextEarningsDate": "2027-02-10",
-        "origin": "rebuilt",
+        "origin": "yahoo-scout",
         "price": 134.33,
         "quoteAsOf": "2026-12-29T15:24:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 0.244,
         "revenuePeriodEnd": "2026-10-31",
-        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
-        "sourcesCount": 5,
+        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
+        "sourcesCount": 7,
         "spark": [
           107.63,
           108.76,
@@ -248,9 +248,9 @@
           133.23,
           132.2
         ],
-        "summary": "Cisco has rallied 46% since November 20 on a $9 billion fiscal 2027 AI infrastructure target announced November 12. Bulls cite revenue up 24.42% to $18.5 billion and raised guidance to $74.8–$75.8 billion; skeptics flag valuation rising from 16.5 to 24 times earnings guidance. Next, results must meet $18–$18.2 billion revenue guidance.",
+        "summary": "Cisco’s networking revenue rose 43% to $11.13 billion in fiscal first-quarter 2027, while management raised its hyperscaler artificial intelligence infrastructure revenue forecast to $9 billion. Research points to stronger AI-driven network traffic and enterprise upgrades, but Cisco faces lower hardware margins, intense competition, and a premium valuation. Zacks currently gives Cisco a Rank #1 and a Strong Buy classification.",
         "targetMeanPrice": 129.04167,
-        "viewMore": "CSCO is trading at $134.33, up 1.61% as of Dec 29, 10:24 AM ET. For the quarter ended October 24, Cisco reported adjusted EPS of $1.40 on revenue of $18.517 billion, up 24.42% from a year earlier. Wall Street consensus for the current quarter is adjusted EPS of $1.35 on $18.16 billion in revenue, within Cisco's projected $1.34–$1.36 EPS and $18–$18.2 billion revenue ranges. By December 24, Cisco's year-to-date share gain had reached 72.96%, putting it on course for its strongest year since 2003, while its $9 billion fiscal 2027 AI infrastructure forecast was more than double fiscal 2026. Based on 5 sources.",
+        "viewMore": "Cisco is up 1.72% today at $134.48, near its 52-week high, as coverage points to stronger demand for AI networking and data-center upgrades. The move is during Tuesday’s regular session; the quote was current at 10:32 a.m. ET.\n\nIn fiscal Q1 2027, Cisco’s networking revenue rose 43% year over year to $11.13 billion, and the company raised its fiscal 2027 hyperscaler AI infrastructure revenue expectation to $9 billion, from $7.5 billion. Competition remains part of the picture: Arista and Nvidia are also expanding in AI networking.\n\nCisco is expected to report fiscal Q2 2027 results after the market closes on Wednesday, Feb. 10, 2027.",
         "week52High": 133.97,
         "week52Low": 72.8,
         "yieldChangeBps": null,
@@ -2513,7 +2513,7 @@
         "currency": "USD",
         "dayHigh": 27.13,
         "dayLow": 26.645,
-        "fetchedAt": "2026-12-29T15:28:36.177Z",
+        "fetchedAt": "2026-12-29T15:31:47.186Z",
         "forwardPe": 3.8255737,
         "headlines": [
           {
@@ -2554,14 +2554,14 @@
         "marketStatus": null,
         "name": "Super Micro Computer Inc",
         "nextEarningsDate": "2027-02-02",
-        "origin": "rebuilt",
+        "origin": "yahoo-scout",
         "price": 26.78,
         "quoteAsOf": "2026-12-29T15:26:17.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 2.975,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
-        "sourcesCount": 5,
+        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
+        "sourcesCount": 10,
         "spark": [
           41.07,
           41.92,
@@ -2626,9 +2626,9 @@
           27.68,
           26.73
         ],
-        "summary": "Super Micro faces two pressures: a December 23 proxy seeking 750 million additional authorized shares, lifting the total 75% to 1.75 billion, and a chip-export law due January 1 imposing location checks and tougher penalties. Bulls cite 156.5% sales growth, while skeptics worry about dilution and debt at 1.3 times cash before February 2, 2027 earnings.",
+        "summary": "SMCI reported $19.9 billion in quarterly revenue and raised fiscal 2027 revenue guidance to $72 billion-$82 billion. Investors remain focused on a proposed 75% increase in authorized shares, heavy customer concentration, weak cash conversion, and tighter artificial-intelligence chip export controls.",
         "targetMeanPrice": 43.06667,
-        "viewMore": "SMCI is trading at $26.78, up 0.19% as of Dec 29, 10:26 AM ET. Super Micro filed its proxy on December 23 seeking approval for 750 million additional authorized shares, raising the total by 75% from 1 billion to 1.75 billion ahead of a February 4 vote. President Trump said on December 27 that he would let the bill tightening AI chip exports to China become law without his signature on January 1, bringing location checks, remote-access rules and tougher penalties for server builders. Super Micro's sales are up 156.5% in a year, but its debt is 1.3 times its cash, with the next earnings report scheduled for February 2, 2027. Based on 5 sources.",
+        "viewMore": "SMCI is up 0.13% at $26.77 so far in Tuesday’s regular session. The latest coverage points to strong AI-server demand and a higher fiscal 2027 revenue outlook, alongside concerns about export controls and possible share dilution.\n\nSuper Micro’s fiscal 2027 revenue outlook was raised to $72 billion–$82 billion, and the company has also launched a petascale all-flash storage server designed for data-intensive workloads. Shareholders have been asked to approve increasing authorized shares from 1 billion to 1.75 billion; that would expand the number of shares the company is permitted to issue.\n\nThe next earnings date hasn’t been set in the available schedule; Super Micro last reported on Tuesday, Nov. 3.",
         "week52High": 51.4,
         "week52Low": 19.48,
         "yieldChangeBps": null,
