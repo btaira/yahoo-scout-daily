@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "asOf": "2026-12-30",
-  "generatedAt": "2026-12-30T15:33:11Z",
+  "generatedAt": "2026-12-30T15:43:41Z",
   "source": "Muse space yahoo-scout-daily (getDashboard)",
   "status": {
     "asOf": "2026-12-30T15:31:01.862Z",
@@ -87,19 +87,13 @@
     "runningUntil": null
   },
   "verification": {
-    "checkedAt": "2026-12-30T15:32:06.506Z",
+    "checkedAt": "2026-12-30T15:42:39.770Z",
     "failures": [],
     "passed": 18,
     "repaired": [],
     "total": 18
   },
   "lists": {
-    "ira": [
-      "GOOG",
-      "TSM",
-      "TM",
-      "SMCI"
-    ],
     "watchlist": [
       "CSCO",
       "LMT",
@@ -115,6 +109,12 @@
       "AMD",
       "LLY",
       "SPCX"
+    ],
+    "ira": [
+      "GOOG",
+      "TSM",
+      "TM",
+      "SMCI"
     ]
   },
   "tickers": [
