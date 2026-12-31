@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "asOf": "2026-12-31",
-  "generatedAt": "2026-12-31T15:34:25Z",
+  "generatedAt": "2026-12-31T15:41:50Z",
   "source": "Muse space yahoo-scout-daily (getDashboard)",
   "status": {
     "asOf": "2026-12-31T15:30:05.934Z",
@@ -87,7 +87,7 @@
     "runningUntil": null
   },
   "verification": {
-    "checkedAt": "2026-12-31T15:33:21.456Z",
+    "checkedAt": "2026-12-31T15:40:57.898Z",
     "failures": [],
     "passed": 18,
     "repaired": [],
@@ -2470,7 +2470,7 @@
         "currency": "USD",
         "dayHigh": 26.1699,
         "dayLow": 25.52,
-        "fetchedAt": "2026-12-31T15:29:38.397Z",
+        "fetchedAt": "2026-12-31T15:34:51.153Z",
         "forwardPe": 3.6648355,
         "headlines": [
           {
@@ -2511,14 +2511,14 @@
         "marketStatus": null,
         "name": "Super Micro Computer Inc",
         "nextEarningsDate": "2027-02-02",
-        "origin": "rebuilt",
+        "origin": "yahoo-scout",
         "price": 25.595,
         "quoteAsOf": "2026-12-31T15:26:33.000Z",
         "revenueCurrency": "USD",
         "revenueGrowthYoy": 2.975,
         "revenuePeriodEnd": "2026-09-30",
-        "sourceLabel": "Rebuilt in Yahoo Scout format · live quote + public news",
-        "sourcesCount": 5,
+        "sourceLabel": "Yahoo Scout original · pulled from Yahoo Finance",
+        "sourcesCount": 10,
         "spark": [
           43.69,
           43.19,
@@ -2583,9 +2583,9 @@
           26.34,
           26.07
         ],
-        "summary": "Super Micro faces dilution and export pressure after seeking 750 million more authorized shares, to 1.75 billion, amid an alleged $2.5 billion China smuggling lawsuit. Bulls cite record $19.9 billion September sales and raised fiscal 2027 outlook to $72 billion-$82 billion; skeptics cite near-12% gross margins. Watch the January 1 export bill and February 2, 2027 earnings.",
+        "summary": "Super Micro faces fresh shareholder allegations involving restricted Nvidia chips and China shipments. Meanwhile, fiscal 2027 first-quarter revenue reached $19.95 billion, but operating cash flow remained negative despite $1.59 billion in net income. Management raised revenue guidance to $72 billion-$82 billion, leaving investors focused on cash conversion, customer concentration, and export-control risks.",
         "targetMeanPrice": 43.06667,
-        "viewMore": "SMCI is trading at $25.59, down 1.82% as of Dec 31, 10:26 AM ET. Singapore charged Megaspeed on December 27 over an alleged conspiracy involving the transfer of 576 Nvidia-powered servers, the same day President Trump said he would let a sweeping AI chip export bill take effect on January 1 without his signature. The shareholder lawsuit alleges middlemen paid Super Micro employees about $50,000 to $100,000 to secure GPU allocations and that an Nvidia employee was paid to let data center inspections pass. One customer accounted for 44% of sales, while sales were up 156.5% in a year and the stock was priced at 6 times earnings. Based on 5 sources.",
+        "viewMore": "SMCI is down 1.82% to $25.59 so far today, as of 10:34 a.m. ET. The move comes amid fresh shareholder-lawsuit allegations involving restricted Nvidia chips and export compliance; Super Micro denies wrongdoing.\n\nThe company’s latest reported quarter, fiscal Q1 2027, brought $19.95 billion in revenue, up 297.5% year over year, but operating cash flow was negative $434 million as inventory and receivables absorbed cash. Super Micro raised its fiscal 2027 revenue outlook to $72 billion–$82 billion.\n\nMizuho lowered its price target to $28 on Dec. 22 while maintaining a Neutral rating. I don't have a date for Super Micro Computer's next earnings report. It last reported on Tuesday, Nov 3.",
         "week52High": 51.4,
         "week52Low": 19.48,
         "yieldChangeBps": null,
